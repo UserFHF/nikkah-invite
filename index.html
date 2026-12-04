@@ -126,11 +126,8 @@ h1{font-size:clamp(1.9rem,8vw,2.7rem);margin:.4rem 0;line-height:1.1}
  <div class="below">
   <section class="rv" style="margin-bottom:2.5rem">
     <h2 class="gold">Share Your Moments</h2>
-    <p class="muted2">Snap something beautiful? We’d love to see it. Tap below to upload your photos and videos and see everyone’s moments.</p>
-    <label class="btn" for="file">Upload Photos &amp; Videos</label>
-    <input type="file" id="file" accept="image/*,video/*" multiple hidden>
-    <p class="muted2" id="status"></p>
-    <div class="gal" id="grid"></div>
+    <p class="muted2">Snap something beautiful? We’d love to see it. Share your photos and videos with Silvia &amp; Nabil through our memory-sharing form.</p>
+    <a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSdBxSPxOYk7F-kwz0kfOEyKJvu0F-67gyVgGiN7zn3O-Ura-w/viewform?usp=header" target="_blank" rel="noopener noreferrer">Upload Photos &amp; Videos</a>
   </section>
   <section class="rv">
     <svg class="orn"><use href="#or"/></svg>
@@ -140,7 +137,6 @@ h1{font-size:clamp(1.9rem,8vw,2.7rem);margin:.4rem 0;line-height:1.1}
  </div>
 </main>
 
-<div id="lbw" onclick="this.classList.remove('on');document.getElementById('lv').pause()"><img id="lb" alt=""><video id="lv" controls playsinline style="display:none"></video></div>
 <script>
 /* ===== EDIT YOUR DETAILS HERE ===== */
 var C = {
@@ -169,18 +165,5 @@ $("seal").addEventListener("click",function(){this.classList.add("crack");setTim
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
 document.querySelectorAll(".rv").forEach(function(el,i){el.style.transitionDelay=(i%4)*.08+"s";io.observe(el)});
 for(var k=0;k<14;k++){var s=document.createElement("span");s.className="pt";s.style.cssText="left:"+Math.random()*100+"%;animation-duration:"+(9+Math.random()*10)+"s;animation-delay:-"+Math.random()*14+"s;transform:scale("+(.5+Math.random())+")";document.body.appendChild(s)}
-var grid=$("grid"),st=$("status"),lb=$("lb"),lv=$("lv");
-function show(it){lb.style.display=it.video?"none":"block";lv.style.display=it.video?"block":"none";if(it.video){lv.src=it.url;lv.play().catch(function(){})}else lb.src=it.url;$("lbw").classList.add("on")}
-function addItem(it,top){var e=document.createElement("div");e.className="th";var m;if(it.video){m=document.createElement("video");m.src=it.url+"#t=0.1";m.preload="metadata";m.muted=true;m.playsInline=true}else{m=document.createElement("img");m.src=it.url;m.loading="lazy";m.alt="Wedding photo"}e.appendChild(m);e.onclick=function(){show(it)};top?grid.prepend(e):grid.append(e)}
-function load(){fetch("/api/photos").then(function(r){return r.json()}).then(function(j){grid.innerHTML="";(j.items||[]).forEach(function(x){addItem(x)});st.textContent=(j.items||[]).length?"":"Nothing yet — be the first to share!"}).catch(function(){st.textContent="Photos and videos will appear here once the site is live."})}
-function shrink(f){return new Promise(function(res,rej){var im=new Image(),u=URL.createObjectURL(f);im.onload=function(){var s=Math.min(1,2000/Math.max(im.width,im.height)),c=document.createElement("canvas");c.width=im.width*s;c.height=im.height*s;c.getContext("2d").drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);c.toBlob(function(b){b?res(b):rej()},"image/jpeg",.85)};im.onerror=rej;im.src=u})}
-$("file").addEventListener("change",async function(){var fs=[].slice.call(this.files),n=0,mod,big=0;
-try{mod=await import("https://esm.sh/@vercel/blob@0.27.0/client")}catch(e){st.textContent="Uploads work once the site is live.";return}
-for(var i=0;i<fs.length;i++){var f=fs[i],isV=f.type.indexOf("video")==0;if(isV&&f.size>100*1024*1024){big++;continue}
-st.textContent="Uploading "+(i+1)+" of "+fs.length+"…";
-try{var body=f,ext=(f.name.split(".").pop()||"mp4").toLowerCase().replace(/[^a-z0-9]/g,"")||"mp4";if(!isV){body=await shrink(f);ext="jpg"}
-var r=await mod.upload("photos/"+Date.now()+"-"+Math.random().toString(36).slice(2,7)+"."+ext,body,{access:"public",handleUploadUrl:"/api/upload",contentType:isV?(f.type||"video/mp4"):"image/jpeg",onUploadProgress:function(p){st.textContent="Uploading "+(i+1)+" of "+fs.length+"… "+Math.round(p.percentage)+"%"}});
-addItem({url:r.url,video:isV},true);n++}catch(e){}}
-st.textContent=n+" file"+(n==1?"":"s")+" uploaded. Thank you!"+(n<fs.length?" ("+(fs.length-n)+" not uploaded"+(big?"; videos over 100 MB are too large":"")+")":"");this.value=""});
-load();
+
 </script></body></html>
