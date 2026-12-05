@@ -189,7 +189,20 @@ h1{color:#681d38;letter-spacing:.13em;font-size:clamp(1.6rem,5vw,2.35rem)}
 .below section:last-child p:first-of-type,
 .below section:last-child p:first-of-type em{color:#4b1429!important;opacity:1;font-weight:400;text-shadow:none}
 
-</style></head><body>
+
+/* Second event: Nikkah celebration on 11 January 2027 */
+.celebration{max-width:520px;margin:2rem auto 1.8rem;padding:1.5rem clamp(.8rem,3vw,1.6rem);border:1px solid rgba(156,48,71,.42);background:linear-gradient(145deg,rgba(255,250,232,.76),rgba(246,229,197,.55));}
+.celebration .eng{font:italic .9rem 'Cormorant Garamond',serif;letter-spacing:.06em;color:#8c5862}
+.celebration-host{font:600 .7rem/1.8 'Cinzel',serif;letter-spacing:.07em;color:#754052;margin:1rem auto;max-width:420px}
+.celebration-names{font-size:clamp(2rem,7vw,2.8rem);color:#681d38;margin:1.1rem auto;line-height:1.2}
+.celebration-names span{font:italic 1rem 'Cormorant Garamond',serif;color:#9a6d67}
+.celebration-date{display:flex;flex-direction:column;align-items:center;gap:.15rem;margin:1.2rem auto;padding:1rem;border-top:1px solid rgba(156,48,71,.3);border-bottom:1px solid rgba(156,48,71,.3);color:#754052;font:600 .8rem 'Cinzel',serif;letter-spacing:.14em}
+.celebration-date strong{font:400 4rem/1 'Cormorant Garamond',serif;color:#681d38}
+.celebration-date b{font-size:1rem;letter-spacing:.12em;margin-top:.45rem;color:#681d38}
+.celebration-venue{font:600 .72rem/1.9 'Cinzel',serif;letter-spacing:.14em;color:#9a6d67}
+.celebration-venue strong{font:600 1.25rem 'Cormorant Garamond',serif;letter-spacing:.03em;color:#681d38}
+@media(max-width:520px){.celebration{margin:1.5rem auto;padding:1.2rem .65rem}}
+\n</style></head><body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8c56e"/><stop offset="1" stop-color="#a87c24"/></linearGradient>
@@ -248,6 +261,22 @@ h1{color:#681d38;letter-spacing:.13em;font-size:clamp(1.6rem,5vw,2.35rem)}
     <div style="margin-top:.5rem"><svg class="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="#b8913a"/></svg><span id="venue" style="font-size:1.3rem"></span><br><span id="addr" style="font-size:1.2rem"></span></div>
   </div>
   <a class="btn rv" id="mapLink" href="#" target="_blank" rel="noopener">Open in Maps</a>
+
+  <div class="celebration rv">
+    <svg class="orn"><use href="#or"/></svg>
+    <p class="eng">BY THE GRACE OF ALMIGHTY, THE MOST GRACIOUS, THE MOST MERCIFUL</p>
+    <p class="celebration-host">NIZAM UDDIN &amp; FAHMIDA AFROZ<br>CORDIALLY INVITE YOU TO THE NIKKAH CELEBRATION OF THEIR DAUGHTER</p>
+    <h2 class="sc celebration-names">Dr. Silvia Nizam Sifat<br><span>with</span><br>Nabil Mohammed Taslim</h2>
+    <p class="celebration-host">SON OF LATE MOHAMMAD ABDUL KHALEQ &amp; WAHEDA YASMIN</p>
+    <div class="celebration-date">
+      <span>MONDAY</span>
+      <strong>11</strong>
+      <span>JANUARY 2027</span>
+      <b>07:00 PM</b>
+    </div>
+    <p class="celebration-venue">VENUE<br><strong>Gulshan Shooting Club</strong><br>Dhaka</p>
+    <svg class="orn"><use href="#or"/></svg>
+  </div>
 
   <div class="count rv">
     <div><b class="gold" id="cd">00</b><i>Days</i></div>
