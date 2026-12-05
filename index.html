@@ -70,6 +70,7 @@ main{padding:clamp(1rem,3vw,2.4rem) 1rem 4rem}
 .below{max-width:650px;margin:clamp(2rem,5vw,3.5rem) auto 0}
 .below section:first-child{padding:clamp(1.3rem,4vw,2.2rem);border:1px solid rgba(184,145,58,.55);border-radius:24px;background:linear-gradient(145deg,rgba(255,250,238,.82),rgba(247,230,191,.62));box-shadow:0 12px 35px rgba(74,45,15,.09)}
 .below h2{letter-spacing:.14em;font-size:clamp(1rem,3vw,1.2rem)}
+.share-qr{display:flex;flex-direction:column;align-items:center;gap:.55rem;margin:1.2rem auto .35rem}.share-qr img{width:210px;height:210px;max-width:65vw;padding:9px;background:#fff;border:1px solid var(--gold);border-radius:10px;box-shadow:0 5px 18px rgba(90,60,10,.13)}.share-qr small{font-size:.9rem;color:var(--cm);letter-spacing:.04em}.share-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:.35rem}.share-actions .btn{margin-left:0!important}
 .below p{max-width:520px;margin-left:auto;margin-right:auto}
 .btn{padding:.82rem 1.65rem;background:linear-gradient(135deg,#c7a04c,#9a711e);border:1px solid #b8913a;color:#fffaf0!important;box-shadow:0 5px 15px rgba(135,96,22,.18);transition:transform .2s,box-shadow .2s,filter .2s}
 .btn:hover{transform:translateY(-2px);filter:brightness(1.06);box-shadow:0 9px 22px rgba(135,96,22,.25)}
@@ -143,9 +144,15 @@ main{padding:clamp(1rem,3vw,2.4rem) 1rem 4rem}
   <section class="rv" style="margin-bottom:2.5rem">
     <h2 class="gold">Share Your Moments</h2>
     <p class="muted2">Captured a beautiful moment? Share your wedding photos and videos with Silvia &amp; Nabil. We’d love to keep these memories close.</p>
-    <a class="btn" href="https://forms.gle/Dt6zEFY9jRS9MUAd8" target="_blank" rel="noopener noreferrer">Upload Photos &amp; Videos</a>
-    <a class="btn" href="gallery.html" style="margin-left:.45rem">View Nikkah Gallery</a>
-    <p class="muted2" style="margin:.6rem auto 0">Explore the memories shared by our family and friends.</p>
+    <div class="share-qr">
+      <img id="uploadQr" alt="QR code to upload wedding photos and videos" width="210" height="210" loading="lazy">
+      <small>Scan to upload photos &amp; videos</small>
+    </div>
+    <div class="share-actions">
+      <a class="btn" href="https://forms.gle/Dt6zEFY9jRS9MUAd8" target="_blank" rel="noopener noreferrer">Upload Photos &amp; Videos</a>
+      <a class="btn" href="gallery.html">View Nikkah Gallery</a>
+    </div>
+    <p class="muted2" style="margin:.6rem auto 0">Scan the code to share your moments, or use the buttons to upload and view the gallery.</p>
   </section>
   <section class="rv">
     <svg class="orn"><use href="#or"/></svg>
@@ -168,6 +175,8 @@ var C = {
 };
 /* =================================== */
 var d=new Date(C.date),$=function(i){return document.getElementById(i)};
+var uploadFormUrl="https://forms.gle/Dt6zEFY9jRS9MUAd8";$("uploadQr").src="https://api.qrserver.com/v1/create-qr-code/?size=420x420&format=png&margin=12&data="+encodeURIComponent(uploadFormUrl);
+
 $("initials").innerHTML=C.bride.charAt(0)+" &amp; "+C.groom.charAt(0);
 $("coupleFoot").innerHTML=C.bride+" &amp; "+C.groom;
 $("brideName").innerHTML=C.brideFull;$("groomName").innerHTML=C.groomFull;
