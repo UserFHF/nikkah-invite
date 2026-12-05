@@ -202,7 +202,8 @@ h1{color:#681d38;letter-spacing:.13em;font-size:clamp(1.6rem,5vw,2.35rem)}
 .celebration-venue{font:600 .72rem/1.9 'Cinzel',serif;letter-spacing:.14em;color:#9a6d67}
 .celebration-venue strong{font:600 1.25rem 'Cormorant Garamond',serif;letter-spacing:.03em;color:#681d38}
 @media(max-width:520px){.celebration{margin:1.5rem auto;padding:1.2rem .65rem}}
-\n
+
+
 /* A standalone heirloom-style invitation for the evening celebration */
 .celebration{position:relative;isolation:isolate;max-width:690px;margin:clamp(2.4rem,6vw,4rem) auto;padding:clamp(2rem,6vw,3.8rem) clamp(1.2rem,6vw,3.8rem);overflow:hidden;color:#54172e;background:radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.9),transparent 58%),linear-gradient(145deg,#fff9e9 0%,#f4e5c7 48%,#fff8e8 100%);border:1px solid #b89155;box-shadow:0 18px 48px rgba(84,23,46,.12),inset 0 0 0 7px rgba(255,255,255,.5),inset 0 0 0 9px rgba(184,145,85,.35);text-align:center}
 .celebration:before,.celebration:after{content:"✧";position:absolute;z-index:-1;color:rgba(156,48,71,.16);font:clamp(7rem,19vw,12rem) 'Cormorant Garamond',serif;line-height:1;pointer-events:none}
@@ -399,7 +400,9 @@ var C = {
   mapUrl: "https://www.google.com/maps/search/?api=1&query=Masjid+al+Mustafa+Madani+Avenue+Dhaka"
 };
 /* =================================== */
-var d=new Date(C.date),$=function(i){return document.getElementById(i)};\n/* Keep the seal action self-contained so unrelated page scripts cannot block it. */\nwindow.openInvitation=function(){var intro=document.getElementById("intro"),main=document.getElementById("main");if(!intro||!main||intro.classList.contains("opening"))return;window.scrollTo(0,0);document.body.style.overflow="hidden";intro.classList.add("opening");window.setTimeout(function(){intro.classList.add("gone");main.classList.add("show");window.scrollTo(0,0);document.body.style.overflow="";window.requestAnimationFrame(function(){window.scrollTo(0,0)});window.setTimeout(function(){window.scrollTo(0,0)},400)},2600)};
+var d=new Date(C.date),$=function(i){return document.getElementById(i)};
+/* Keep the seal action self-contained so unrelated page scripts cannot block it. */
+window.openInvitation=function(){var intro=document.getElementById("intro"),main=document.getElementById("main");if(!intro||!main||intro.classList.contains("opening"))return;window.scrollTo(0,0);document.body.style.overflow="hidden";intro.classList.add("opening");window.setTimeout(function(){intro.classList.add("gone");main.classList.add("show");window.scrollTo(0,0);document.body.style.overflow="";window.requestAnimationFrame(function(){window.scrollTo(0,0)});window.setTimeout(function(){window.scrollTo(0,0)},400)},2600)};
 var uploadFormUrl="https://forms.gle/Dt6zEFY9jRS9MUAd8";$("uploadQr").src="https://api.qrserver.com/v1/create-qr-code/?size=420x420&format=png&margin=12&data="+encodeURIComponent(uploadFormUrl);
 
 $("initials").innerHTML=C.bride.charAt(0)+" &amp; "+C.groom.charAt(0);$("letterNames").innerHTML=C.bride+" <i>&amp;</i> "+C.groom;
@@ -412,7 +415,9 @@ var z={timeZone:"Asia/Dhaka"},f=function(o){return d.toLocaleDateString("en-GB",
 function tick(){var s=Math.max(0,Math.floor((d-new Date())/1000)),p=function(n){return String(n).padStart(2,"0")};
 $("cd").textContent=p(Math.floor(s/86400));$("ch").textContent=p(Math.floor(s%86400/3600));$("cm").textContent=p(Math.floor(s%3600/60));$("cs").textContent=p(s%60)}
 tick();setInterval(tick,1000);
-/* Keep browser-restored pages at the invitation start. */\nfunction resetInviteScroll(){window.scrollTo(0,0);document.documentElement.scrollTop=0;document.body.scrollTop=0}\nresetInviteScroll();window.addEventListener("pageshow",resetInviteScroll);
+/* Keep browser-restored pages at the invitation start. */
+function resetInviteScroll(){window.scrollTo(0,0);document.documentElement.scrollTop=0;document.body.scrollTop=0}
+resetInviteScroll();window.addEventListener("pageshow",resetInviteScroll);
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
 document.querySelectorAll(".rv").forEach(function(el,i){el.style.transitionDelay=(i%4)*.08+"s";io.observe(el)});
 for(var k=0;k<14;k++){var s=document.createElement("span");s.className="pt";s.style.cssText="left:"+Math.random()*100+"%;animation-duration:"+(9+Math.random()*10)+"s,2.4s;animation-delay:-"+Math.random()*14+"s,-"+Math.random()*2.4+"s;transform:scale(" + "(.5+Math.random())" + ")";document.body.appendChild(s)}for(var j=0;j<34;j++){var p=document.createElement("span");p.className="intro-sparkle";p.style.cssText="left:"+(5+Math.random()*90)+"%;top:"+(8+Math.random()*84)+"%;animation-delay:-"+Math.random()*2.8+"s;animation-duration:"+(2.1+Math.random()*2.2)+"s;transform:scale(" + "(.65+Math.random()*.8)" + ")";$("intro").appendChild(p)}
