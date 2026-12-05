@@ -106,6 +106,36 @@ h1{color:#681d38;letter-spacing:.13em;font-size:clamp(1.6rem,5vw,2.35rem)}
 .pt{background:radial-gradient(#fff4d5,#b96d78);opacity:.35}
 @media(max-width:520px){.card{padding:2.2rem .7rem 2rem}.card:before{inset:5px}.card .fl{width:95px;height:95px}.nm{font-size:2.55rem}.below section:first-child{border-radius:0}}
 
+
+/* Animated keepsake envelope entrance */
+#intro{overflow:hidden;padding:1.5rem;background:radial-gradient(ellipse at 50% 42%,#fff9e9 0%,#f5e8ce 54%,#e8d4b4 100%)}
+#intro:before{content:"";position:absolute;inset:16px;border:1px solid rgba(156,48,71,.24);pointer-events:none}
+#intro .intro-kicker{font:600 .72rem 'Cinzel',serif;letter-spacing:.28em;color:#7c3448}
+#intro .intro-initials{font-size:2.7rem!important;color:#681d38;margin:.2rem 0 .65rem}
+.envelope{position:relative;width:min(84vw,370px);height:238px;perspective:1100px;filter:drop-shadow(0 22px 20px rgba(77,35,39,.2));isolation:isolate}
+.env-back{position:absolute;inset:0;background:linear-gradient(145deg,#ead7b9,#c9a982);border:1px solid #b68d68;border-radius:4px}
+.letter{position:absolute;z-index:1;left:7%;right:7%;bottom:8px;height:88%;padding:1.3rem .6rem .8rem;background:linear-gradient(160deg,#fffaf0,#f4e7d2);border:1px solid #c9aa78;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#681d38;transition:transform 1.15s cubic-bezier(.2,.75,.25,1),z-index 0s .2s}
+.letter:before{content:"";position:absolute;inset:7px;border:1px solid rgba(156,48,71,.3);pointer-events:none}
+.letter-top,.letter-bottom{font:600 .56rem 'Cinzel',serif;letter-spacing:.18em}
+.letter-names{font:2.3rem 'Great Vibes',cursive;margin:.45rem 0}
+.letter-names i{font-style:normal;font-size:1.5rem;color:#b38a4c}
+.letter-rule{font-size:.7rem;color:#b38a4c;letter-spacing:.25em}
+.letter-bottom{margin-top:.5rem}
+.env-flap{position:absolute;z-index:4;inset:0;background:linear-gradient(155deg,#e9d4b4,#c5a17b);clip-path:polygon(0 0,100% 0,50% 58%);transform-origin:50% 0;transition:transform .95s cubic-bezier(.2,.7,.2,1);backface-visibility:visible;border-top:1px solid rgba(255,255,255,.55)}
+.env-front{position:absolute;z-index:3;inset:0;background:linear-gradient(145deg,transparent 49.5%,rgba(255,244,222,.96) 50%),linear-gradient(35deg,#d7bc98,#f0dfc5);clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%);border:1px solid rgba(155,111,72,.55)}
+.env-ornament{position:absolute;z-index:5;left:50%;top:58%;transform:translate(-50%,-50%);font:2.1rem 'Great Vibes',cursive;color:rgba(104,29,56,.52);pointer-events:none}
+.seal{position:absolute;z-index:6;left:50%;top:58%;transform:translate(-50%,-50%);width:72px;height:72px;border-radius:50%;font-size:1.8rem;color:#f7e9c8;background:radial-gradient(circle at 34% 27%,#b84b61,#762139 68%,#4c1428);border:1px solid #d8b879;box-shadow:0 5px 12px rgba(65,15,30,.35),inset 0 0 0 4px rgba(255,235,193,.16),inset 0 0 0 6px rgba(215,181,119,.55);animation:sealBreathe 2.4s ease-in-out infinite;transition:opacity .35s,transform .55s}
+.seal span{display:block;text-shadow:0 1px 2px #4b1023}
+@keyframes sealBreathe{50%{box-shadow:0 7px 17px rgba(65,15,30,.4),inset 0 0 0 4px rgba(255,235,193,.2),inset 0 0 0 6px rgba(215,181,119,.7)}}
+#intro.opening .seal{opacity:0;transform:translate(-50%,-50%) scale(1.65) rotate(22deg);animation:none}
+#intro.opening .env-flap{transform:rotateX(180deg);z-index:0}
+#intro.opening .letter{transform:translateY(-112px);z-index:5}
+#intro.opening .env-front{transition:opacity .8s .2s;opacity:.18}
+#intro.opening .env-ornament{opacity:0}
+#intro .intro-hint{margin-top:.5rem;font-size:.68rem;letter-spacing:.17em;text-transform:uppercase;color:#936c65}
+@media(max-width:420px){.envelope{height:210px}.letter-names{font-size:2rem}#intro .intro-initials{font-size:2.3rem!important}}
+@media(prefers-reduced-motion:reduce){.letter,.env-flap,.seal{transition:none;animation:none}}
+
 </style></head><body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -119,12 +149,24 @@ h1{color:#681d38;letter-spacing:.13em;font-size:clamp(1.6rem,5vw,2.35rem)}
 </defs></svg>
 
 <div id="intro">
-  <svg class="ln" width="34" height="86" style="left:14%"><use href="#lan"/></svg>
-  <svg class="ln" width="34" height="86" style="right:14%;animation-delay:-2s"><use href="#lan"/></svg>
-  <small>You are cordially invited</small>
-  <div class="sc gold" id="initials" style="font-size:3.4rem"></div>
-  <button class="seal" id="seal" aria-label="Open invitation">✦</button>
-  <small>Break the seal to begin</small>
+  <svg class="ln" width="34" height="86" style="left:9%"><use href="#lan"/></svg>
+  <svg class="ln" width="34" height="86" style="right:9%;animation-delay:-2s"><use href="#lan"/></svg>
+  <small class="intro-kicker">A special invitation</small>
+  <div class="sc gold intro-initials" id="initials"></div>
+  <div class="envelope" id="envelope" aria-label="Wedding invitation envelope">
+    <div class="letter">
+      <span class="letter-top">YOU ARE INVITED</span>
+      <span class="letter-names" id="letterNames">Silvia <i>&amp;</i> Nabil</span>
+      <span class="letter-rule">✦　✦　✦</span>
+      <span class="letter-bottom">NIKKAH CEREMONY</span>
+    </div>
+    <div class="env-back"></div>
+    <div class="env-flap"></div>
+    <div class="env-front"></div>
+    <div class="env-ornament">❧</div>
+    <button class="seal" id="seal" aria-label="Break the seal and open invitation"><span>✦</span></button>
+  </div>
+  <small class="intro-hint">Tap the seal to open your invitation</small>
 </div>
 
 <main id="main">
@@ -205,7 +247,7 @@ var C = {
 var d=new Date(C.date),$=function(i){return document.getElementById(i)};
 var uploadFormUrl="https://forms.gle/Dt6zEFY9jRS9MUAd8";$("uploadQr").src="https://api.qrserver.com/v1/create-qr-code/?size=420x420&format=png&margin=12&data="+encodeURIComponent(uploadFormUrl);
 
-$("initials").innerHTML=C.bride.charAt(0)+" &amp; "+C.groom.charAt(0);
+$("initials").innerHTML=C.bride.charAt(0)+" &amp; "+C.groom.charAt(0);$("letterNames").innerHTML=C.bride+" <i>&amp;</i> "+C.groom;
 $("coupleFoot").innerHTML=C.bride+" &amp; "+C.groom;
 $("brideName").innerHTML=C.brideFull;$("groomName").innerHTML=C.groomFull;
 $("brideParents").innerHTML=C.brideParents;$("groomParents").innerHTML=C.groomParents;
@@ -216,7 +258,7 @@ $("time").textContent="After Asr Prayer";
 function tick(){var s=Math.max(0,Math.floor((d-new Date())/1000)),p=function(n){return String(n).padStart(2,"0")};
 $("cd").textContent=p(Math.floor(s/86400));$("ch").textContent=p(Math.floor(s%86400/3600));$("cm").textContent=p(Math.floor(s%3600/60));$("cs").textContent=p(s%60)}
 tick();setInterval(tick,1000);
-$("seal").addEventListener("click",function(){this.classList.add("crack");setTimeout(function(){$("intro").classList.add("gone");$("main").classList.add("show")},550)});
+$("seal").addEventListener("click",function(){if($("intro").classList.contains("opening"))return;$("intro").classList.add("opening");setTimeout(function(){$("intro").classList.add("gone");$("main").classList.add("show")},1750)});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
 document.querySelectorAll(".rv").forEach(function(el,i){el.style.transitionDelay=(i%4)*.08+"s";io.observe(el)});
 for(var k=0;k<14;k++){var s=document.createElement("span");s.className="pt";s.style.cssText="left:"+Math.random()*100+"%;animation-duration:"+(9+Math.random()*10)+"s;animation-delay:-"+Math.random()*14+"s;transform:scale("+(.5+Math.random())+")";document.body.appendChild(s)}
