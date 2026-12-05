@@ -324,7 +324,33 @@ main{max-width:100%;background:radial-gradient(ellipse at 50% 24%,rgba(255,255,2
 .verse-panel,.below section:first-child{border:1px solid #c6a46a!important;background:linear-gradient(145deg,#fffdf5,#f3e2c2)!important;box-shadow:inset 0 0 0 5px rgba(255,255,255,.6),inset 0 0 0 7px rgba(194,157,99,.15),0 14px 32px rgba(75,24,48,.09)!important}
 @media(max-width:520px){.card.combined-invitation{margin:.4rem auto 1.5rem!important;padding:3.1rem .85rem 2.3rem!important}.card.combined-invitation:before{inset:9px!important}.card .nm{font-size:clamp(2.8rem,10.5vw,3.7rem)!important}}
 
-</style></head><body>
+</style><style id="luxury-background-reference">
+html,body{min-height:100%;background-color:#efe2c1!important}
+body{
+ background-image:
+ radial-gradient(ellipse at 50% 12%,rgba(255,251,237,.98) 0%,rgba(246,231,199,.72) 34%,transparent 70%),
+ radial-gradient(ellipse at 0% 48%,rgba(173,130,55,.2),transparent 38%),
+ radial-gradient(ellipse at 100% 62%,rgba(119,47,54,.12),transparent 40%),
+ linear-gradient(135deg,#f9f0db 0%,#e8d6ad 48%,#f5e9cf 100%)!important;
+ background-attachment:fixed!important
+}
+body::before{
+ content:"";position:fixed;inset:0;z-index:0;pointer-events:none;
+ background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%201200%201600%22%20preserveAspectRatio%3D%22xMidYMid%20slice%22%3E%0A%3Cdefs%3E%0A%20%3Cpattern%20id%3D%22lattice%22%20width%3D%22190%22%20height%3D%22190%22%20patternUnits%3D%22userSpaceOnUse%22%3E%0A%20%20%3Cg%20fill%3D%22none%22%20stroke%3D%22%239a7029%22%20stroke-width%3D%221.35%22%20stroke-opacity%3D%22.26%22%3E%0A%20%20%20%3Cpath%20d%3D%22M95%208%20120%2070%20182%2095%20120%20120%2095%20182%2070%20120%208%2095%2070%2070Z%22%2F%3E%0A%20%20%20%3Cpath%20d%3D%22M95%2032%20132%2058%20158%2095%20132%20132%2095%20158%2058%20132%2032%2095%2058%2058Z%22%2F%3E%0A%20%20%20%3Cpath%20d%3D%22M95%208V182M8%2095H182M33%2033%20157%20157M157%2033%2033%20157%22%2F%3E%0A%20%20%20%3Ccircle%20cx%3D%2295%22%20cy%3D%2295%22%20r%3D%2248%22%2F%3E%3Ccircle%20cx%3D%2295%22%20cy%3D%2295%22%20r%3D%2214%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%3C%2Fpattern%3E%0A%20%3Cg%20id%3D%22corner%22%20fill%3D%22none%22%20stroke%3D%22%2398702d%22%20stroke-width%3D%222.4%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%0A%20%20%3Cpath%20d%3D%22M12%20235C12%20150%2038%20104%2098%2098C158%2092%20184%2054%20184%2012M12%20150C52%20150%2080%20130%2095%2096C108%2065%20133%2048%20177%2048%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M20%20190C66%20190%2095%20166%20112%20130C128%2095%20151%2083%20190%2082%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M44%20228C82%20220%20103%20197%20116%20168C130%20137%20153%20120%20182%20118%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M60%2020C60%2054%2079%2069%20108%2075C137%2081%20151%2098%20152%20126%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M20%2080C50%2080%2066%2064%2076%2038C87%2012%20105%208%20126%208%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M35%20122C62%20120%2078%20103%2088%2078C96%2057%20111%2045%20136%2042%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M97%2096C76%2088%2063%2075%2059%2057M112%20130C91%20126%2078%20112%2073%2094M148%2082C133%2069%20129%2055%20134%2036%22%2F%3E%0A%20%20%3Cg%20stroke-width%3D%221.8%22%3E%0A%20%20%20%3Cpath%20d%3D%22M95%2096C74%2075%2062%2076%2055%2092C70%20103%2081%20104%2095%2096ZM95%2096C116%2075%20128%2076%20135%2092C120%20103%20109%20104%2095%2096Z%22%2F%3E%0A%20%20%20%3Cpath%20d%3D%22M112%20130C91%20109%2080%20113%2077%20130C92%20140%20102%20140%20112%20130ZM112%20130C133%20109%20144%20113%20147%20130C132%20140%20122%20140%20112%20130Z%22%2F%3E%0A%20%20%20%3Cpath%20d%3D%22M76%2038C58%2024%2049%2031%2050%2046C62%2054%2070%2051%2076%2038ZM76%2038C93%2024%20102%2031%20101%2046C89%2054%2082%2051%2076%2038Z%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Cg%20stroke-width%3D%221.8%22%3E%0A%20%20%20%3Cpath%20d%3D%22M184%2012C211%2027%20219%2051%20205%2069C188%2061%20180%2040%20184%2012Z%22%2F%3E%0A%20%20%20%3Cpath%20d%3D%22M177%2048C207%2050%20224%2066%20217%2088C194%2085%20179%2071%20177%2048Z%22%2F%3E%0A%20%20%20%3Cpath%20d%3D%22M190%2082C218%2093%20229%20114%20216%20133C195%20124%20185%20106%20190%2082Z%22%2F%3E%0A%20%20%20%3Cpath%20d%3D%22M182%20118C208%20132%20214%20153%20198%20168C180%20155%20174%20137%20182%20118Z%22%2F%3E%0A%20%20%3C%2Fg%3E%0A%20%20%3Ccircle%20cx%3D%2295%22%20cy%3D%2296%22%20r%3D%229%22%2F%3E%3Ccircle%20cx%3D%22112%22%20cy%3D%22130%22%20r%3D%227%22%2F%3E%3Ccircle%20cx%3D%2276%22%20cy%3D%2238%22%20r%3D%226%22%2F%3E%0A%20%3C%2Fg%3E%0A%3C%2Fdefs%3E%0A%3Crect%20width%3D%221200%22%20height%3D%221600%22%20fill%3D%22url(%23lattice)%22%20opacity%3D%22.55%22%2F%3E%0A%3Cg%20opacity%3D%22.8%22%3E%0A%20%3Cuse%20href%3D%22%23corner%22%20x%3D%220%22%20y%3D%220%22%2F%3E%0A%20%3Cuse%20href%3D%22%23corner%22%20transform%3D%22translate(1200%200)%20scale(-1%201)%22%2F%3E%0A%20%3Cuse%20href%3D%22%23corner%22%20transform%3D%22translate(0%201600)%20scale(1%20-1)%22%2F%3E%0A%20%3Cuse%20href%3D%22%23corner%22%20transform%3D%22translate(1200%201600)%20scale(-1%20-1)%22%2F%3E%0A%3C%2Fg%3E%0A%3Cg%20fill%3D%22none%22%20stroke%3D%22%23a58242%22%20stroke-width%3D%221.5%22%20stroke-opacity%3D%22.36%22%3E%0A%20%3Cpath%20d%3D%22M460%2028H560M640%2028H740M460%201572H560M640%201572H740%22%2F%3E%0A%20%3Cpath%20d%3D%22M35%20480V560M35%201040V1120M1165%20480V560M1165%201040V1120%22%2F%3E%0A%20%3Cpath%20d%3D%22M600%2014l13%2014-13%2014-13-14zM600%201558l13%2014-13%2014-13-14z%22%2F%3E%0A%3C%2Fg%3E%0A%3Cg%20fill%3D%22%23a58242%22%20fill-opacity%3D%22.38%22%3E%0A%20%3Ccircle%20cx%3D%22600%22%20cy%3D%2228%22%20r%3D%223%22%2F%3E%3Ccircle%20cx%3D%22600%22%20cy%3D%221572%22%20r%3D%223%22%2F%3E%0A%20%3Ccircle%20cx%3D%2235%22%20cy%3D%22800%22%20r%3D%223%22%2F%3E%3Ccircle%20cx%3D%221165%22%20cy%3D%22800%22%20r%3D%223%22%2F%3E%0A%3C%2Fg%3E%0A%3C%2Fsvg%3E");background-position:center;background-size:100% 100%;background-repeat:no-repeat;
+ opacity:.9
+}
+body::after{
+ content:"";position:fixed;inset:17px;z-index:2;pointer-events:none;
+ border:1px solid rgba(137,96,32,.48);outline:1px solid rgba(255,251,235,.78);outline-offset:5px;
+ box-shadow:inset 0 0 0 6px rgba(255,250,232,.25),inset 0 0 80px rgba(145,103,36,.1)
+}
+main{position:relative;z-index:1}
+#intro{background:
+ radial-gradient(ellipse at center,rgba(255,251,237,.97),rgba(242,225,190,.91) 58%,rgba(194,155,83,.55)),
+ linear-gradient(135deg,#f8edd5,#e2c990)!important}
+@media(max-width:520px){body::after{inset:9px}}
+</style>
+</head><body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e8c56e"/><stop offset="1" stop-color="#a87c24"/></linearGradient>
@@ -469,53 +495,3 @@ document.querySelectorAll(".rv").forEach(function(el,i){el.style.transitionDelay
 for(var k=0;k<14;k++){var s=document.createElement("span");s.className="pt";s.style.cssText="left:"+Math.random()*100+"%;animation-duration:"+(9+Math.random()*10)+"s,2.4s;animation-delay:-"+Math.random()*14+"s,-"+Math.random()*2.4+"s;transform:scale(" + "(.5+Math.random())" + ")";document.body.appendChild(s)}for(var j=0;j<34;j++){var p=document.createElement("span");p.className="intro-sparkle";p.style.cssText="left:"+(5+Math.random()*90)+"%;top:"+(8+Math.random()*84)+"%;animation-delay:-"+Math.random()*2.8+"s;animation-duration:"+(2.1+Math.random()*2.2)+"s;transform:scale(" + "(.65+Math.random()*.8)" + ")";$("intro").appendChild(p)}
 
 </script></body></html>
-/* Dramatic full-page luxury background upgrade */
-html{background:#ead8b0}
-body{background:
- radial-gradient(ellipse at 50% 8%,rgba(255,250,231,.98) 0%,rgba(246,229,190,.72) 35%,transparent 68%),
- radial-gradient(ellipse at 0% 48%,rgba(183,135,47,.22),transparent 38%),
- radial-gradient(ellipse at 100% 70%,rgba(120,55,40,.13),transparent 42%),
- repeating-linear-gradient(124deg,rgba(126,91,32,.035) 0 1px,transparent 1px 7px),
- linear-gradient(135deg,#f8edcf 0%,#e7d09b 48%,#f6e7c1 100%);background-attachment:fixed;}
-body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.68;
- background:
- radial-gradient(ellipse at 0 0,transparent 0 110px,rgba(166,119,35,.28) 111px 113px,transparent 114px 130px,rgba(166,119,35,.16) 131px 133px,transparent 134px),
- radial-gradient(ellipse at 100% 0,transparent 0 110px,rgba(166,119,35,.28) 111px 113px,transparent 114px 130px,rgba(166,119,35,.16) 131px 133px,transparent 134px),
- radial-gradient(ellipse at 0 100%,transparent 0 110px,rgba(166,119,35,.28) 111px 113px,transparent 114px 130px,rgba(166,119,35,.16) 131px 133px,transparent 134px),
- radial-gradient(ellipse at 100% 100%,transparent 0 110px,rgba(166,119,35,.28) 111px 113px,transparent 114px 130px,rgba(166,119,35,.16) 131px 133px,transparent 134px);
-}
-body:after{content:"";position:fixed;inset:16px;z-index:0;pointer-events:none;border:1px solid rgba(154,109,28,.32);outline:1px solid rgba(255,250,231,.55);outline-offset:5px;box-shadow:inset 0 0 90px rgba(154,109,28,.09)}
-#intro{background:radial-gradient(ellipse at center,rgba(255,250,231,.96),rgba(235,213,163,.9) 58%,rgba(190,145,60,.28)),repeating-linear-gradient(125deg,rgba(126,91,32,.04) 0 1px,transparent 1px 7px),linear-gradient(135deg,#f8edcf,#e7d09b)}
-@media(max-width:520px){body:after{inset:8px}}
-
-/* Embossed luxury stationery with restrained Islamic geometric ornament */
-body{background:
- radial-gradient(ellipse at 50% 12%,rgba(255,252,239,.98),rgba(242,224,180,.66) 43%,transparent 72%),
- repeating-linear-gradient(45deg,rgba(119,83,24,.025) 0 1px,transparent 1px 5px),
- linear-gradient(135deg,#f9efd7,#e6cf98 52%,#f5e6c2)!important}
-body:before{opacity:.82;background-image:
- url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='none' stroke='%239d762c' stroke-opacity='.27' stroke-width='1.1'%3E%3Cpath d='M90 8 112 30 90 52 68 30Z M90 52 112 74 90 96 68 74Z M8 90 30 68 52 90 30 112Z M52 90 74 68 96 90 74 112Z M90 96 112 118 90 140 68 118Z M96 90 118 68 140 90 118 112Z M90 140 112 162 90 174 68 162Z M140 90 162 68 174 90 162 112Z'/%3E%3Ccircle cx='90' cy='90' r='44'/%3E%3Ccircle cx='90' cy='90' r='32' stroke-opacity='.16'/%3E%3Cpath d='M0 0 45 45M180 0 135 45M0 180 45 135M180 180 135 135' stroke-opacity='.15'/%3E%3C/g%3E%3C/svg%3E");background-size:180px 180px,auto,auto;}
-body:after{border:1px solid rgba(148,103,26,.42);outline:1px solid rgba(255,252,235,.8);outline-offset:5px;box-shadow:inset 0 0 120px rgba(153,110,32,.13),0 0 18px rgba(255,250,228,.5)}
-.card{background:linear-gradient(145deg,#fff9e9 0%,#f5e4bb 48%,#fff4d8 100%);box-shadow:0 24px 65px rgba(81,54,14,.25),inset 0 0 0 2px rgba(255,255,255,.55),inset 0 0 35px rgba(176,130,39,.12)}
-.card:before{border-style:double;border-width:3px;opacity:.82}
-#intro{background:radial-gradient(ellipse at center,#fff9e8 0%,#f0dfb2 58%,#d8bd7c 100%)}
-
-
-/* Stronger full-page embossed geometric stationery background */
-html,body{min-height:100%;background-color:#ead7aa!important}
-body{background-image:
- radial-gradient(ellipse at 50% 12%,rgba(255,252,238,.96) 0%,rgba(246,227,185,.72) 36%,transparent 72%),
- radial-gradient(ellipse at 0% 50%,rgba(164,119,39,.23),transparent 38%),
- radial-gradient(ellipse at 100% 65%,rgba(119,48,43,.13),transparent 42%),
- repeating-linear-gradient(135deg,rgba(121,84,27,.045) 0 1px,transparent 1px 5px),
- linear-gradient(135deg,#fbf0d4 0%,#e7d09b 49%,#f4e4bd 100%)!important;
- background-attachment:fixed!important}
-body::before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.66!important;
- background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22180%22%20height%3D%22180%22%20viewBox%3D%220%200%20180%20180%22%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%2389601e%22%20stroke-width%3D%221.35%22%20stroke-opacity%3D%22.56%22%3E%3Cpath%20d%3D%22M90%207%20108%2058%20159%2090%20108%20122%2090%20173%2072%20122%2021%2090%2072%2058Z%22%2F%3E%3Cpath%20d%3D%22M90%2024%20120%2060%20156%2090%20120%20120%2090%20156%2060%20120%2024%2090%2060%2060Z%22%2F%3E%3Cpath%20d%3D%22M90%207V173M7%2090H173M31%2031%20149%20149M149%2031%2031%20149%22%2F%3E%3Cpath%20d%3D%22M90%2036%20101%2079%20144%2090%20101%20101%2090%20144%2079%20101%2036%2090%2079%2079Z%22%2F%3E%3Cpath%20d%3D%22M90%2047%20111%2069%20133%2090%20111%20111%2090%20133%2069%20111%2047%2090%2069%2069Z%22%2F%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2290%22%20r%3D%2266%22%2F%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2290%22%20r%3D%2254%22%20stroke-opacity%3D%22.38%22%2F%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%2290%22%20r%3D%2210%22%2F%3E%3Cpath%20d%3D%22M90%200Q105%2020%20120%200M90%20180Q105%20160%20120%20180M0%2090Q20%2075%200%2060M180%2090Q160%2075%20180%2060%22%20stroke-opacity%3D%22.3%22%2F%3E%3C%2Fg%3E%3Cg%20fill%3D%22%239b742e%22%20fill-opacity%3D%22.45%22%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%227%22%20r%3D%222.2%22%2F%3E%3Ccircle%20cx%3D%2290%22%20cy%3D%22173%22%20r%3D%222.2%22%2F%3E%3Ccircle%20cx%3D%227%22%20cy%3D%2290%22%20r%3D%222.2%22%2F%3E%3Ccircle%20cx%3D%22173%22%20cy%3D%2290%22%20r%3D%222.2%22%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E")!important;background-repeat:repeat!important;background-size:280px 280px!important;mix-blend-mode:multiply}
-body::after{content:"";position:fixed;inset:19px;z-index:0;pointer-events:none;
- border:2px solid rgba(139,96,27,.52)!important;outline:1px solid rgba(255,250,229,.9);outline-offset:5px;
- box-shadow:inset 0 0 0 7px rgba(255,249,225,.34),inset 0 0 90px rgba(143,101,29,.12),0 0 24px rgba(255,249,225,.35)!important}
-#intro{background:
- radial-gradient(ellipse at center,rgba(255,250,232,.96),rgba(240,220,174,.9) 55%,rgba(186,139,55,.42)),
- repeating-linear-gradient(135deg,rgba(121,84,27,.05) 0 1px,transparent 1px 5px)!important}
-@media(max-width:520px){body::after{inset:10px}}
