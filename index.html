@@ -138,11 +138,16 @@ h1{color:#681d38;letter-spacing:.13em;font-size:clamp(1.6rem,5vw,2.35rem)}
 
 
 /* Brighter, softly twinkling champagne sparkles */
-.pt{width:5px;height:5px;background:radial-gradient(circle,#fffef2 0%,#fff0bd 34%,#d5a44c 72%,rgba(213,164,76,0) 100%);opacity:.9;box-shadow:0 0 5px 2px rgba(255,239,183,.72),0 0 13px 4px rgba(218,174,91,.42);animation:fall linear infinite,sparklePulse 2.4s ease-in-out infinite}
-.pt:before,.pt:after{content:"";position:absolute;left:50%;top:50%;display:block;transform:translate(-50%,-50%);border-radius:2px;background:linear-gradient(transparent,rgba(255,250,226,.95),transparent);box-shadow:0 0 7px rgba(255,235,177,.8)}
-.pt:before{width:1px;height:15px}
-.pt:after{width:15px;height:1px;background:linear-gradient(90deg,transparent,rgba(255,250,226,.95),transparent)}
-@keyframes sparklePulse{0%,100%{opacity:.28;filter:brightness(.9)}50%{opacity:1;filter:brightness(1.65)}}
+.pt{width:6px;height:6px;background:radial-gradient(circle,#fffdf4 0%,#f5d58b 24%,#a96d2d 68%,rgba(169,109,45,0) 100%);opacity:.95;box-shadow:0 0 5px 2px rgba(255,226,157,.85),0 0 13px 4px rgba(151,87,43,.42);animation:fall linear infinite,sparklePulse 2.4s ease-in-out infinite}
+.pt:before,.pt:after{content:"";position:absolute;left:50%;top:50%;display:block;transform:translate(-50%,-50%);border-radius:2px;background:linear-gradient(transparent,#fff9df 24%,#9b5a2d 50%,#fff9df 76%,transparent);box-shadow:0 0 8px rgba(255,224,151,.95)}
+.pt:before{width:1.5px;height:21px}
+.pt:after{width:21px;height:1.5px;background:linear-gradient(90deg,transparent,#fff9df 24%,#9b5a2d 50%,#fff9df 76%,transparent)}
+.intro-sparkle{position:absolute;z-index:0;width:5px;height:5px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,#fff 0%,#ffe6a3 28%,#a45d2b 72%,transparent 100%);box-shadow:0 0 7px 3px rgba(255,222,150,.9),0 0 18px 5px rgba(156,82,43,.35);animation:introTwinkle 2.8s ease-in-out infinite}
+.intro-sparkle:before,.intro-sparkle:after{content:"";position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:linear-gradient(transparent,#fff9e4 25%,#a65f30 50%,#fff9e4 75%,transparent);box-shadow:0 0 8px rgba(255,230,174,.95)}
+.intro-sparkle:before{width:1.5px;height:22px}
+.intro-sparkle:after{width:22px;height:1.5px}
+@keyframes introTwinkle{0%,100%{opacity:.28;transform:scale(.65);filter:brightness(.85)}45%,55%{opacity:1;transform:scale(1.25);filter:brightness(1.55)}} 
+@keyframes sparklePulse{0%,100%{opacity:.42;filter:brightness(.9)}50%{opacity:1;filter:brightness(1.5)}}
 #intro:after{border-color:rgba(184,145,98,.28);box-shadow:0 0 0 18px rgba(255,255,255,.12),0 0 34px rgba(255,235,190,.28),0 0 90px rgba(196,148,77,.2)}
 .envelope{filter:drop-shadow(0 25px 24px rgba(77,35,39,.18)) drop-shadow(0 0 16px rgba(255,226,165,.32))}
 #intro.opening .envelope{filter:drop-shadow(0 25px 24px rgba(77,35,39,.16)) drop-shadow(0 0 24px rgba(255,228,171,.48))}
@@ -309,6 +314,6 @@ tick();setInterval(tick,1000);
 $("seal").addEventListener("click",function(){if($("intro").classList.contains("opening"))return;$("intro").classList.add("opening");setTimeout(function(){$("intro").classList.add("gone");$("main").classList.add("show")},2450)});
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
 document.querySelectorAll(".rv").forEach(function(el,i){el.style.transitionDelay=(i%4)*.08+"s";io.observe(el)});
-for(var k=0;k<24;k++){var s=document.createElement("span");s.className="pt";s.style.cssText="left:"+Math.random()*100+"%;animation-duration:"+(9+Math.random()*10)+"s,2.4s;animation-delay:-"+Math.random()*14+"s,-"+Math.random()*2.4+"s;transform:scale(" + "(.5+Math.random())" + ")";document.body.appendChild(s)}
+for(var k=0;k<14;k++){var s=document.createElement("span");s.className="pt";s.style.cssText="left:"+Math.random()*100+"%;animation-duration:"+(9+Math.random()*10)+"s,2.4s;animation-delay:-"+Math.random()*14+"s,-"+Math.random()*2.4+"s;transform:scale(" + "(.5+Math.random())" + ")";document.body.appendChild(s)}for(var j=0;j<34;j++){var p=document.createElement("span");p.className="intro-sparkle";p.style.cssText="left:"+(5+Math.random()*90)+"%;top:"+(8+Math.random()*84)+"%;animation-delay:-"+Math.random()*2.8+"s;animation-duration:"+(2.1+Math.random()*2.2)+"s;transform:scale(" + "(.65+Math.random()*.8)" + ")";$("intro").appendChild(p)}
 
 </script></body></html>
