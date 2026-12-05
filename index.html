@@ -261,6 +261,22 @@ h1{color:#681d38;letter-spacing:.13em;font-size:clamp(1.6rem,5vw,2.35rem)}
 .celebration-names{max-width:560px;margin-left:auto;margin-right:auto}
 @media(max-width:520px){.couple-lockup{padding:.4rem .1rem .7rem}.couple-lockup .nm{font-size:clamp(2.7rem,10vw,3.35rem)}.couple-amp{font-size:1.9rem}}
 
+
+/* One continuous invitation for both wedding dates */
+.combined-invitation{max-width:760px;padding:clamp(2.4rem,7vw,5rem) clamp(1.1rem,5vw,3.5rem) 2.6rem}
+.event-block{max-width:510px;margin:1.25rem auto;padding:1.4rem clamp(.8rem,3vw,1.6rem);border:1px solid rgba(156,48,71,.35);background:linear-gradient(145deg,rgba(255,250,232,.76),rgba(246,229,197,.48));position:relative}
+.event-kicker{margin:0 0 .4rem;color:#9a6d67;font:600 .68rem 'Cinzel',serif;letter-spacing:.2em}
+.event-title{margin:.2rem auto .8rem;color:#681d38;font-size:clamp(1.2rem,4vw,1.55rem);letter-spacing:.12em}
+.event-date{display:flex;flex-direction:column;align-items:center;gap:.12rem;margin:1rem auto;padding:.85rem .6rem;border-top:1px solid rgba(156,48,71,.3);border-bottom:1px solid rgba(156,48,71,.3);color:#754052;font:600 .76rem 'Cinzel',serif;letter-spacing:.16em}
+.event-date strong{font:400 clamp(3.8rem,12vw,5rem)/.95 'Cormorant Garamond',serif;color:#681d38}
+.event-date b{margin-top:.35rem;color:#681d38;font-size:.9rem;letter-spacing:.13em}
+.event-venue{margin:.7rem auto .2rem;color:#8b6870;font:600 .76rem/1.8 'Cinzel',serif;letter-spacing:.1em}
+.event-venue strong{color:#681d38;font:600 1.45rem 'Cormorant Garamond',serif;letter-spacing:.02em}
+.event-connector{display:flex;align-items:center;justify-content:center;gap:.8rem;max-width:180px;margin:1.25rem auto;color:#b89155}
+.event-connector i{display:block;width:70px;height:1px;background:linear-gradient(90deg,transparent,#b89155,transparent)}
+.combined-invitation .celebration-host{margin:1rem auto;color:#805363}
+@media(max-width:520px){.combined-invitation{padding:2.2rem .7rem 2rem}.event-block{padding:1.15rem .65rem;margin:1rem auto}.event-venue strong{font-size:1.3rem}}
+
 </style></head><body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -295,7 +311,7 @@ h1{color:#681d38;letter-spacing:.13em;font-size:clamp(1.6rem,5vw,2.35rem)}
 </div>
 
 <main id="main">
- <div class="card">
+ <div class="card combined-invitation">
   <svg class="fl" style="top:-18px;left:-18px"><use href="#cor"/></svg>
   <svg class="fl" style="bottom:-24px;right:-22px;transform:rotate(180deg)"><use href="#cor"/></svg>
   <svg class="ln" width="30" height="76" style="right:13%;top:14px"><use href="#lan"/></svg>
@@ -304,10 +320,8 @@ h1{color:#681d38;letter-spacing:.13em;font-size:clamp(1.6rem,5vw,2.35rem)}
   <div class="ar gold rv">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div>
   <svg class="orn"><use href="#or"/></svg>
   <p class="eng rv">In the name of Allah,<br>the Most Gracious, the Most Merciful</p>
-  <p class="rv" style="margin:1.1rem 1rem .3rem">With the blessings of our families<br>and the grace of Allah, we cordially invite you to the</p>
-  <h1 class="cz gold rv">NIKKAH CEREMONY</h1>
-  <svg class="orn"><use href="#or"/></svg>
-  <p class="rv" style="margin:0">of</p>
+  <p class="rv" style="margin:1.1rem 1rem .3rem">With the blessings of our families<br>and the grace of Allah, we cordially invite you to celebrate the marriage of</p>
+
   <div class="couple-lockup rv">
     <div class="nm sc gold" id="brideName"></div>
     <p class="par" id="brideParents"></p>
@@ -316,12 +330,27 @@ h1{color:#681d38;letter-spacing:.13em;font-size:clamp(1.6rem,5vw,2.35rem)}
     <p class="par" id="groomParents"></p>
   </div>
 
-  <div class="db rv">
-    <b id="dline"></b>
-    <b id="time" style="font-size:1.25rem"></b>
-    <div style="margin-top:.5rem"><svg class="pin" viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z" fill="#b8913a"/></svg><span id="venue" style="font-size:1.3rem"></span><br><span id="addr" style="font-size:1.2rem"></span></div>
-  </div>
-  <a class="btn rv" id="mapLink" href="#" target="_blank" rel="noopener">Open in Maps</a>
+  <svg class="orn"><use href="#or"/></svg>
+  <p class="eng rv" style="margin:.4rem auto 1.1rem">REQUEST THE PLEASURE OF YOUR COMPANY AT THE FOLLOWING CELEBRATIONS</p>
+
+  <section class="event-block rv">
+    <p class="event-kicker">THE FIRST CELEBRATION</p>
+    <h2 class="event-title cz">NIKKAH CEREMONY</h2>
+    <div class="event-date"><span>SUNDAY</span><strong>10</strong><span>JANUARY 2027</span><b>AFTER ASR PRAYER</b></div>
+    <p class="event-venue"><strong id="venue"></strong><br><span id="addr"></span></p>
+    <a class="btn" id="mapLink" href="#" target="_blank" rel="noopener">Open in Maps</a>
+  </section>
+
+  <div class="event-connector rv"><span>✦</span><i></i><span>✦</span></div>
+
+  <section class="event-block rv">
+    <p class="event-kicker">THE SECOND CELEBRATION</p>
+    <h2 class="event-title cz">NIKKAH CELEBRATION</h2>
+    <p class="celebration-host">NIZAM UDDIN &amp; FAHMIDA AFROZ<br>CORDIALLY INVITE YOU TO THE NIKKAH CELEBRATION OF THEIR DAUGHTER</p>
+    <div class="event-date"><span>MONDAY</span><strong>11</strong><span>JANUARY 2027</span><b>07:00 PM</b></div>
+    <p class="event-venue"><strong>Gulshan Shooting Club</strong><br>Dhaka</p>
+    <a class="btn celebration-map" href="https://www.google.com/maps/search/?api=1&amp;query=Gulshan+Shooting+Club+Dhaka+Bangladesh" target="_blank" rel="noopener noreferrer">View Venue Location</a>
+  </section>
 
   <div class="count rv">
     <div><b class="gold" id="cd">00</b><i>Days</i></div>
@@ -329,31 +358,12 @@ h1{color:#681d38;letter-spacing:.13em;font-size:clamp(1.6rem,5vw,2.35rem)}
     <div><b class="gold" id="cm">00</b><i>Min</i></div>
     <div><b class="gold" id="cs">00</b><i>Sec</i></div>
   </div>
-
-  <p class="sc rv" style="font-size:1.7rem;margin:1.5rem 0 0;color:var(--ci)">Your presence and duas will make our Nikkah more special.</p>
+  <p class="sc rv" style="font-size:1.7rem;margin:1.5rem 0 0;color:var(--ci)">Your presence and duas will make our celebrations more special.</p>
   <svg class="orn"><use href="#or"/></svg>
   <p class="rv" style="margin:0;font-style:italic;font-size:1.2rem">With love,</p>
   <div class="sc gold rv" id="coupleFoot" style="font-size:2.6rem"></div>
   <svg class="mq" viewBox="0 0 300 100"><use href="#mq"/></svg>
  </div>
-
- <div class="celebration rv">
-    <svg class="orn"><use href="#or"/></svg>
-    <p class="eng">BY THE GRACE OF ALMIGHTY, THE MOST GRACIOUS, THE MOST MERCIFUL</p>
-    <p class="celebration-host">NIZAM UDDIN &amp; FAHMIDA AFROZ<br>CORDIALLY INVITE YOU TO THE NIKKAH CELEBRATION OF THEIR DAUGHTER</p>
-    <h2 class="sc celebration-names">Dr. Silvia Nizam Sifat<br><span>with</span><br>Nabil Mohammed Taslim</h2>
-    <p class="celebration-host">SON OF LATE MOHAMMAD ABDUL KHALEQ &amp; WAHEDA YASMIN</p>
-    <div class="celebration-date">
-      <span>MONDAY</span>
-      <strong>11</strong>
-      <span>JANUARY 2027</span>
-      <b>07:00 PM</b>
-    </div>
-    <p class="celebration-venue">VENUE<br><strong>Gulshan Shooting Club</strong><br>Dhaka</p>
-    <a class="btn celebration-map" href="https://www.google.com/maps/search/?api=1&amp;query=Gulshan+Shooting+Club+Dhaka+Bangladesh" target="_blank" rel="noopener noreferrer">View Venue Location</a>
-    <svg class="orn"><use href="#or"/></svg>
-  </div>
-
  <div class="below">
   <section class="rv" style="margin-bottom:2.5rem">
     <h2 class="gold">Share Your Moments</h2>
