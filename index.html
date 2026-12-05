@@ -231,6 +231,14 @@ h1{color:#681d38;letter-spacing:.13em;font-size:clamp(1.6rem,5vw,2.35rem)}
 .celebration-map{display:inline-block;margin:1rem auto .2rem;padding:.78rem 1.35rem;font-size:.7rem;letter-spacing:.12em}
 .celebration-map:before{content:"⌖";font-size:1rem;margin-right:.5rem;vertical-align:-.05em}
 
+
+/* Give the closing Quranic verse a clear, high-contrast presentation */
+.verse-panel{max-width:580px;margin:2.2rem auto 0;padding:1.6rem 1.3rem;background:linear-gradient(145deg,#fff9e9,#f1e1c2);border:1px solid rgba(156,48,71,.42);box-shadow:0 8px 24px rgba(84,23,46,.08);text-align:center}
+.verse-panel .verse-text{max-width:460px;margin:.4rem auto .7rem!important;color:#421126!important;font:600 clamp(1.25rem,4vw,1.55rem)/1.65 'Cormorant Garamond',Georgia,serif!important;opacity:1!important;text-shadow:none!important}
+.verse-panel .verse-reference{margin:.35rem auto!important;color:#713449!important;font:600 .82rem 'Cinzel',Georgia,serif!important;letter-spacing:.1em;opacity:1!important}
+.verse-panel .orn{opacity:1}
+@media(max-width:520px){.verse-panel{margin:1.8rem .15rem 0;padding:1.35rem .9rem}.verse-panel .verse-text{line-height:1.55!important}}
+
 </style></head><body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -336,10 +344,11 @@ h1{color:#681d38;letter-spacing:.13em;font-size:clamp(1.6rem,5vw,2.35rem)}
     </div>
     <p class="muted2" style="margin:.6rem auto 0">Scan the code to share your moments, or use the buttons to upload and view the gallery.</p>
   </section>
-  <section class="rv">
+  <section class="rv verse-panel">
     <svg class="orn"><use href="#or"/></svg>
-    <p style="font-size:1.25rem;max-width:430px;margin:0 auto"><em>“And of His signs is that He created for you mates that you may find tranquility in them.”</em></p>
-    <p class="muted2">Surah Ar-Rum · 30:21</p>
+    <p class="verse-text">“And of His signs is that He created for you mates that you may find tranquility in them.”</p>
+    <p class="verse-reference">Surah Ar-Rum · 30:21</p>
+    <svg class="orn"><use href="#or"/></svg>
   </section>
  </div>
 </main>
