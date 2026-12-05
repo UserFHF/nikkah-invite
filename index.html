@@ -250,6 +250,17 @@ h1{color:#681d38;letter-spacing:.13em;font-size:clamp(1.6rem,5vw,2.35rem)}
 .celebration-names{font-size:clamp(2.8rem,8vw,4rem);background:linear-gradient(115deg,#681d38,#a34a55 35%,#9b743a 58%,#681d38 85%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 2px 3px rgba(91,30,49,.13))}
 @media(max-width:520px){.card .nm{font-size:clamp(2.8rem,11vw,3.6rem)}.card .nm:before,.card .nm:after{margin:0 .22em}.celebration-names{font-size:clamp(2.55rem,9vw,3.2rem)}}
 
+
+/* Present both names as one joined couple signature */
+.couple-lockup{max-width:590px;margin:1.2rem auto .4rem;padding:.6rem .3rem 1rem;position:relative}
+.couple-lockup .nm{margin:.35rem auto .12rem!important}
+.couple-lockup .par{margin:.1rem auto .2rem!important}
+.couple-amp{display:flex;align-items:center;justify-content:center;gap:.8rem;margin:.45rem auto .5rem;color:#b89155;font:italic 2.2rem 'Cormorant Garamond',serif;line-height:1}
+.couple-amp:before,.couple-amp:after{content:"";width:52px;height:1px;background:linear-gradient(90deg,transparent,#b89155)}
+.couple-amp:after{background:linear-gradient(90deg,#b89155,transparent)}
+.celebration-names{max-width:560px;margin-left:auto;margin-right:auto}
+@media(max-width:520px){.couple-lockup{padding:.4rem .1rem .7rem}.couple-lockup .nm{font-size:clamp(2.7rem,10vw,3.35rem)}.couple-amp{font-size:1.9rem}}
+
 </style></head><body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -297,11 +308,13 @@ h1{color:#681d38;letter-spacing:.13em;font-size:clamp(1.6rem,5vw,2.35rem)}
   <h1 class="cz gold rv">NIKKAH CEREMONY</h1>
   <svg class="orn"><use href="#or"/></svg>
   <p class="rv" style="margin:0">of</p>
-  <div class="nm sc gold rv" id="brideName"></div>
-  <p class="par rv" id="brideParents"></p>
-  <p class="rv" style="margin:.2rem 0;font-size:1.2rem">with</p>
-  <div class="nm sc gold rv" id="groomName"></div>
-  <p class="par rv" id="groomParents"></p>
+  <div class="couple-lockup rv">
+    <div class="nm sc gold" id="brideName"></div>
+    <p class="par" id="brideParents"></p>
+    <div class="couple-amp" aria-label="and">&amp;</div>
+    <div class="nm sc gold" id="groomName"></div>
+    <p class="par" id="groomParents"></p>
+  </div>
 
   <div class="db rv">
     <b id="dline"></b>
