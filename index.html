@@ -408,8 +408,7 @@ $("brideName").innerHTML=C.brideFull;$("groomName").innerHTML=C.groomFull;
 $("brideParents").innerHTML=C.brideParents;$("groomParents").innerHTML=C.groomParents;
 $("venue").innerHTML=C.venue;$("addr").innerHTML=C.address;$("mapLink").href=C.mapUrl;
 var z={timeZone:"Asia/Dhaka"},f=function(o){return d.toLocaleDateString("en-GB",Object.assign({},z,o))};
-$("dline").textContent=f({weekday:"long"})+", "+f({day:"numeric"})+" "+f({month:"long"})+" "+f({year:"numeric"});
-$("time").textContent="After Asr Prayer";
+/* The combined invitation displays both event dates directly in the markup. */
 function tick(){var s=Math.max(0,Math.floor((d-new Date())/1000)),p=function(n){return String(n).padStart(2,"0")};
 $("cd").textContent=p(Math.floor(s/86400));$("ch").textContent=p(Math.floor(s%86400/3600));$("cm").textContent=p(Math.floor(s%3600/60));$("cs").textContent=p(s%60)}
 tick();setInterval(tick,1000);
