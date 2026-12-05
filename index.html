@@ -239,6 +239,17 @@ h1{color:#681d38;letter-spacing:.13em;font-size:clamp(1.6rem,5vw,2.35rem)}
 .verse-panel .orn{opacity:1}
 @media(max-width:520px){.verse-panel{margin:1.8rem .15rem 0;padding:1.35rem .9rem}.verse-panel .verse-text{line-height:1.55!important}}
 
+
+/* Signature treatment for the couple's names */
+.card .nm{position:relative;display:table;margin:1rem auto .35rem;padding:.12em .35em .2em;font-family:'Great Vibes',cursive;font-size:clamp(3rem,10vw,4.5rem);line-height:1.08;letter-spacing:.01em;background:linear-gradient(115deg,#6b1938 5%,#a34a55 28%,#8b642d 48%,#6b1938 68%,#b17b39 90%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;text-shadow:0 2px 0 rgba(255,250,232,.55);filter:drop-shadow(0 2px 3px rgba(91,30,49,.13))}
+.card .nm:before,.card .nm:after{content:"✦";display:inline-block;vertical-align:middle;margin:0 .42em;color:#b89155;-webkit-text-fill-color:#b89155;font: .42em 'Cormorant Garamond',serif;opacity:.9}
+.card .nm:after{content:"✧"}
+.card .par{color:#805363;font-size:1.03rem;letter-spacing:.025em}
+.card .nm#brideName{margin-top:1.2rem}
+.card .nm#groomName{margin-top:1.2rem}
+.celebration-names{font-size:clamp(2.8rem,8vw,4rem);background:linear-gradient(115deg,#681d38,#a34a55 35%,#9b743a 58%,#681d38 85%);-webkit-background-clip:text;background-clip:text;color:transparent;-webkit-text-fill-color:transparent;filter:drop-shadow(0 2px 3px rgba(91,30,49,.13))}
+@media(max-width:520px){.card .nm{font-size:clamp(2.8rem,11vw,3.6rem)}.card .nm:before,.card .nm:after{margin:0 .22em}.celebration-names{font-size:clamp(2.55rem,9vw,3.2rem)}}
+
 </style></head><body>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
@@ -328,7 +339,7 @@ h1{color:#681d38;letter-spacing:.13em;font-size:clamp(1.6rem,5vw,2.35rem)}
     <p class="celebration-venue">VENUE<br><strong>Gulshan Shooting Club</strong><br>Dhaka</p>
     <a class="btn celebration-map" href="https://www.google.com/maps/search/?api=1&amp;query=Gulshan+Shooting+Club+Dhaka+Bangladesh" target="_blank" rel="noopener noreferrer">View Venue Location</a>
     <svg class="orn"><use href="#or"/></svg>
-  </di
+  </div>
 
  <div class="below">
   <section class="rv" style="margin-bottom:2.5rem">
