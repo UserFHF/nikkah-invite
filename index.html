@@ -678,32 +678,15 @@ main{padding:clamp(1rem,4vw,2.4rem) 1rem 4rem!important}
 
 
 
-
-
-<style id="envelope-pocket-correction">
-/* Real pocket layering: insert begins tucked below the pocket edge and slides upward inside the envelope */
-#intro .envelope{border-radius:11px!important;overflow:hidden!important;clip-path:none!important;isolation:isolate!important}
-#intro .env-back{border-radius:11px!important;z-index:1!important}
-#intro .letter{left:9%!important;right:9%!important;bottom:-128px!important;height:82%!important;border-radius:6px 6px 2px 2px!important;transform:translate3d(0,0,0) scale(.97)!important;z-index:2!important;opacity:1!important;transition:bottom 1500ms cubic-bezier(.2,.68,.18,1),transform 1500ms cubic-bezier(.2,.68,.18,1)!important}
-#intro .env-front{z-index:4!important;border-radius:0 0 11px 11px!important;clip-path:polygon(0 0,50% 56%,100% 0,100% 100%,0 100%)!important}
-#intro .env-flap{z-index:5!important}
-#intro .env-ornament,#intro .seal{z-index:6!important}
-#intro.opening .letter{bottom:12px!important;transform:translate3d(0,0,0) scale(1.005)!important;z-index:3!important;transition-delay:180ms!important}
-#intro.opening .env-flap{z-index:0!important}
-#intro.opening .env-front{opacity:1!important;z-index:4!important;transition:opacity 400ms ease 700ms!important}
-#intro.opening .env-ornament,#intro.opening .seal{opacity:0!important;transition:opacity 300ms ease!important}
-@media(max-width:420px){#intro .letter{bottom:-112px!important;height:82%!important}#intro.opening .letter{bottom:10px!important}}
-</style>
-
-<style id="actual-paper-emergence-fix">
-/* Fix cascade conflict: animate the paper's bottom position and let its top edge emerge beyond the envelope */
-#intro .envelope{overflow:visible!important;clip-path:none!important}
-#intro .letter{height:112%!important;bottom:-128px!important;left:9%!important;right:9%!important;z-index:2!important;transform:translate3d(0,0,0) scale(.97)!important;transition:bottom 1450ms cubic-bezier(.18,.68,.18,1),transform 1450ms cubic-bezier(.18,.68,.18,1)!important}
-#intro.opening .letter{bottom:12px!important;transform:translate3d(0,0,0) scale(1.005)!important;z-index:2!important;transition-delay:180ms!important}
-#intro .env-back{z-index:1!important}
-#intro .env-front{z-index:4!important}
-#intro .env-flap{z-index:5!important}
-#intro.opening .env-flap{z-index:0!important}
-@media(max-width:420px){#intro .letter{height:112%!important;bottom:-112px!important}#intro.opening .letter{bottom:10px!important}}
+<style id="envelope-corner-and-paper-containment">
+/* Softly rounded stationery corners; conceal the insert while tucked and at the pocket edge */
+#intro .envelope{border-radius:12px!important;overflow:hidden!important;clip-path:inset(0 round 12px)!important}
+#intro .env-back{border-radius:12px!important}
+#intro .env-front{border-radius:0 0 12px 12px!important}
+#intro .letter{bottom:0!important;height:82%!important;left:9%!important;right:9%!important;border-radius:5px 5px 0 0!important;transform:translate3d(0,34px,0) scale(.955)!important;z-index:2!important}
+#intro.opening .envelope{overflow:visible!important;clip-path:none!important}
+#intro.opening .letter{transform:translate3d(0,-132px,0) scale(1.015)!important;z-index:3!important}
+#intro.opening .env-front{border-radius:0 0 12px 12px!important;z-index:4!important}
+@media(max-width:420px){#intro .letter{transform:translate3d(0,30px,0) scale(.95)!important}#intro.opening .letter{transform:translate3d(0,-112px,0) scale(1.01)!important}}
 </style>
 </body></html>
