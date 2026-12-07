@@ -675,4 +675,24 @@ main{padding:clamp(1rem,4vw,2.4rem) 1rem 4rem!important}
 @media(max-width:420px){#intro .letter{transform:translate3d(0,22px,0) scale(.96)!important}#intro.opening .letter{transform:translate3d(0,-112px,0) scale(1.01)!important}}
 @media(prefers-reduced-motion:reduce){#intro .envelope,#intro .letter,#intro .env-flap,#intro .env-front,#intro .seal,#main{transition:none!important}}
 </style>
+
+<style id="ornate-interface-upgrade">
+/* Elevated editorial wedding stationery: ornamental frame, delicate gilding, refined surfaces */
+:root{--lux-gold:#b18a45;--lux-rose:#7d3044;--lux-cream:#fff8ec}
+body{background:radial-gradient(ellipse at 50% -8%,rgba(219,183,112,.24),transparent 48%),linear-gradient(135deg,#f4e8d0 0%,#eee0c3 48%,#f7eddb 100%)!important}
+#main{isolation:isolate}
+.card.combined-invitation{background:linear-gradient(145deg,rgba(255,251,241,.97),rgba(247,231,202,.96))!important;border:1px solid rgba(177,138,69,.88)!important;box-shadow:0 22px 55px rgba(83,49,32,.13),0 0 0 5px rgba(255,249,235,.72),0 0 0 6px rgba(177,138,69,.28)!important}
+.card.combined-invitation:before{inset:12px!important;border:1px solid rgba(177,138,69,.46)!important;border-radius:inherit!important}
+.card.combined-invitation:after{content:"✦  ❧  ✦";position:absolute;top:18px;left:0;right:0;text-align:center;font:13px 'Cinzel',serif;letter-spacing:.38em;color:rgba(157,117,52,.68);pointer-events:none}
+.card .nm,.letter-names{ text-shadow:0 1px 0 rgba(255,255,255,.8),0 5px 18px rgba(135,87,42,.08)!important }
+.event-block,.db,.verse-panel{background:linear-gradient(145deg,rgba(255,253,247,.82),rgba(246,232,208,.72))!important;border-color:rgba(177,138,69,.6)!important;box-shadow:0 8px 24px rgba(87,55,30,.055),inset 0 1px rgba(255,255,255,.9)!important}
+.btn{border-color:rgba(157,117,52,.72)!important;background:linear-gradient(180deg,rgba(255,252,244,.86),rgba(243,226,194,.68))!important;box-shadow:0 3px 10px rgba(95,62,31,.06)!important;transition:transform 220ms ease,box-shadow 220ms ease,background 220ms ease!important}
+.btn:active{transform:translateY(1px) scale(.985)!important;box-shadow:0 1px 4px rgba(95,62,31,.08)!important}
+#intro{background:radial-gradient(ellipse at 50% 34%,rgba(255,255,255,.72),transparent 35%),radial-gradient(circle at 50% 30%,#fbf0d4,#ecd9a8)!important}
+#intro .intro-kicker{letter-spacing:.34em!important;color:#8b704b!important}
+#intro .intro-initials{font-size:clamp(3rem,12vw,5rem)!important;text-shadow:0 2px 0 rgba(255,255,255,.6),0 8px 28px rgba(145,105,45,.12)!important}
+#intro .intro-hint{letter-spacing:.18em!important;font-size:.68rem!important;color:#8b704b!important}
+@media(max-width:600px){.card.combined-invitation{box-shadow:0 14px 35px rgba(83,49,32,.11),0 0 0 3px rgba(255,249,235,.65),0 0 0 4px rgba(177,138,69,.23)!important}.card.combined-invitation:before{inset:8px!important}}
+@media(prefers-reduced-motion:reduce){.btn{transition:none!important}}
+</style>
 </body></html>
