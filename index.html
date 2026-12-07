@@ -640,4 +640,20 @@ main{padding:clamp(1rem,4vw,2.4rem) 1rem 4rem!important}
 @media(max-width:420px){#intro.opening .letter{transform:translate3d(0,-120px,0) scale(1.015)!important}}
 @media(prefers-reduced-motion:reduce){#intro .env-flap,#intro .letter,#intro .envelope,#intro .env-front{transition:none!important}}
 </style>
+
+<style id="paper-emerges-from-envelope">
+/* Make the insert visibly slide from inside the pocket, not jump from below it */
+#intro .envelope{overflow:visible!important;perspective:900px!important}
+#intro .letter{position:absolute!important;left:8%!important;right:8%!important;bottom:8%!important;height:84%!important;z-index:2!important;transform:translate3d(0,28px,0) scale(.965)!important;opacity:1!important;transition:transform 1450ms cubic-bezier(.22,.72,.18,1)!important;will-change:transform!important}
+#intro .env-back{z-index:1!important}
+#intro .env-front{z-index:4!important;pointer-events:none!important}
+#intro .env-flap{z-index:5!important;transform-origin:50% 0!important}
+#intro .env-ornament{z-index:6!important;pointer-events:none!important}
+#intro .seal{z-index:7!important}
+#intro.opening .letter{transform:translate3d(0,-132px,0) scale(1.015)!important;z-index:3!important;transition:transform 1750ms cubic-bezier(.18,.76,.18,1)!important}
+#intro.opening .env-flap{transform:rotateX(-178deg)!important;z-index:0!important;transition:transform 900ms cubic-bezier(.22,.72,.18,1)!important}
+#intro.opening .env-front{opacity:1!important;transform:none!important;transition:opacity 500ms ease 650ms!important}
+#intro.opening .env-ornament,#intro.opening .seal{opacity:0!important;transition:opacity 350ms ease!important}
+@media(max-width:420px){#intro .letter{transform:translate3d(0,24px,0) scale(.96)!important}#intro.opening .letter{transform:translate3d(0,-112px,0) scale(1.01)!important}}
+</style>
 </body></html>
