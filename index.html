@@ -694,4 +694,16 @@ main{padding:clamp(1rem,4vw,2.4rem) 1rem 4rem!important}
 #intro.opening .env-ornament,#intro.opening .seal{opacity:0!important;transition:opacity 300ms ease!important}
 @media(max-width:420px){#intro .letter{bottom:-112px!important;height:82%!important}#intro.opening .letter{bottom:10px!important}}
 </style>
+
+<style id="actual-paper-emergence-fix">
+/* Fix cascade conflict: animate the paper's bottom position and let its top edge emerge beyond the envelope */
+#intro .envelope{overflow:visible!important;clip-path:none!important}
+#intro .letter{height:112%!important;bottom:-128px!important;left:9%!important;right:9%!important;z-index:2!important;transform:translate3d(0,0,0) scale(.97)!important;transition:bottom 1450ms cubic-bezier(.18,.68,.18,1),transform 1450ms cubic-bezier(.18,.68,.18,1)!important}
+#intro.opening .letter{bottom:12px!important;transform:translate3d(0,0,0) scale(1.005)!important;z-index:2!important;transition-delay:180ms!important}
+#intro .env-back{z-index:1!important}
+#intro .env-front{z-index:4!important}
+#intro .env-flap{z-index:5!important}
+#intro.opening .env-flap{z-index:0!important}
+@media(max-width:420px){#intro .letter{height:112%!important;bottom:-112px!important}#intro.opening .letter{bottom:10px!important}}
+</style>
 </body></html>
