@@ -561,4 +561,22 @@ main{padding:clamp(1rem,4vw,2.4rem) 1rem 4rem!important}
 @keyframes cinemaBloom{0%{opacity:0;transform:scale(.72) rotate(-8deg)}22%{opacity:.92}68%{opacity:.58}100%{opacity:0;transform:scale(1.22) rotate(3deg)}}
 @media(prefers-reduced-motion:reduce){#intro.opening:before{animation:none;opacity:0}}
 </style>
+
+<style id="visible-envelope-unfold">
+/* Clearly visible envelope choreography */
+#intro .envelope{transform-style:preserve-3d!important;perspective:1400px!important}
+#intro .env-back{z-index:0!important;box-shadow:inset 0 0 0 1px rgba(255,255,255,.28)}
+#intro .letter{z-index:2!important;transform:translateY(0) scale(.985)!important;transition:transform 1.65s cubic-bezier(.14,.82,.18,1),filter 1.3s ease!important}
+#intro .env-flap{z-index:5!important;transform-origin:50% 0!important;backface-visibility:visible!important;transition:transform 1.5s cubic-bezier(.18,.82,.18,1),filter 1s ease!important}
+#intro .env-front{z-index:4!important;transform-origin:50% 100%;transition:transform 1.25s cubic-bezier(.18,.8,.18,1),opacity 1s ease,filter 1s ease!important}
+#intro .env-ornament{z-index:6!important;transition:opacity .45s ease,transform .7s cubic-bezier(.2,.8,.2,1)!important}
+#intro.opening .env-flap{transform:rotateX(205deg)!important;filter:brightness(1.16)!important}
+#intro.opening .letter{transform:translateY(-155px) scale(1.045)!important;z-index:7!important;filter:drop-shadow(0 24px 28px rgba(105,61,44,.24))!important}
+#intro.opening .env-front{transform:translateY(32px) rotateX(-13deg)!important;opacity:.42!important;filter:brightness(1.13)!important}
+#intro.opening .env-ornament{transform:translate(-50%,-50%) scale(1.5) rotate(18deg)!important;opacity:0!important}
+#intro.opening .envelope{transform:translateY(8px) scale(1.06)!important;filter:drop-shadow(0 32px 46px rgba(77,35,39,.27))!important}
+#intro.opening .seal{transform:translate(-50%,-50%) scale(1.85) rotate(28deg)!important;opacity:0!important;filter:blur(5px)!important}
+@media(max-width:420px){#intro.opening .letter{transform:translateY(-128px) scale(1.025)!important}}
+@media(prefers-reduced-motion:reduce){#intro .letter,#intro .env-flap,#intro .env-front{transition:none!important}}
+</style>
 </body></html>
