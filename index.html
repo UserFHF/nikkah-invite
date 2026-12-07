@@ -656,4 +656,23 @@ main{padding:clamp(1rem,4vw,2.4rem) 1rem 4rem!important}
 #intro.opening .env-ornament,#intro.opening .seal{opacity:0!important;transition:opacity 350ms ease!important}
 @media(max-width:420px){#intro .letter{transform:translate3d(0,24px,0) scale(.96)!important}#intro.opening .letter{transform:translate3d(0,-112px,0) scale(1.01)!important}}
 </style>
+
+<style id="professional-motion-polish">
+/* Restrained, synchronized choreography; avoid filters/layout work during motion */
+#intro .envelope{transform:translate3d(0,0,0);transition:transform 900ms cubic-bezier(.2,.75,.25,1)!important;backface-visibility:hidden}
+#intro .letter{transition:transform 1450ms cubic-bezier(.22,.68,.18,1)!important;backface-visibility:hidden;transform:translate3d(0,25px,0) scale(.965)!important}
+#intro .env-flap{transition:transform 780ms cubic-bezier(.32,.02,.18,1)!important;backface-visibility:hidden;transform:rotateX(0deg)!important}
+#intro .env-front{transition:opacity 500ms ease 520ms!important}
+#intro .seal{transition:transform 420ms cubic-bezier(.2,.7,.2,1),opacity 360ms ease!important;filter:none!important}
+#intro.opening .env-flap{transform:rotateX(-178deg)!important;transition-delay:80ms!important}
+#intro.opening .letter{transform:translate3d(0,-132px,0) scale(1.015)!important;transition-delay:260ms!important}
+#intro.opening .env-front{opacity:1!important;transition-delay:820ms!important}
+#intro.opening .seal{transform:translate3d(0,4px,0) scale(.88)!important;opacity:0!important;transition-delay:0ms!important}
+#intro.opening .envelope{transform:translate3d(0,-3px,0)!important}
+#intro,#main{backface-visibility:hidden}
+#main{filter:none!important;transition:opacity 850ms cubic-bezier(.22,.68,.18,1),transform 900ms cubic-bezier(.22,.68,.18,1)!important;transform:translate3d(0,12px,0) scale(.998)!important}
+#main.show{filter:none!important;transform:translate3d(0,0,0) scale(1)!important}
+@media(max-width:420px){#intro .letter{transform:translate3d(0,22px,0) scale(.96)!important}#intro.opening .letter{transform:translate3d(0,-112px,0) scale(1.01)!important}}
+@media(prefers-reduced-motion:reduce){#intro .envelope,#intro .letter,#intro .env-flap,#intro .env-front,#intro .seal,#main{transition:none!important}}
+</style>
 </body></html>
