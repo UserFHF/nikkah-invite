@@ -689,4 +689,16 @@ main{padding:clamp(1rem,4vw,2.4rem) 1rem 4rem!important}
 #intro.opening .env-front{border-radius:0 0 12px 12px!important;z-index:4!important}
 @media(max-width:420px){#intro .letter{transform:translate3d(0,30px,0) scale(.95)!important}#intro.opening .letter{transform:translate3d(0,-112px,0) scale(1.01)!important}}
 </style>
+
+<style id="seal-phase-paper-clip-fix">
+/* Keep the insert physically clipped inside the envelope during the seal-opening phase.
+   Only release the clipping once the paper is moving upward out of the pocket. */
+#intro .envelope{overflow:hidden!important;clip-path:inset(0 round 12px)!important}
+#intro:not(.opening) .letter{transform:translate3d(0,0,0) scale(.955)!important;bottom:0!important;z-index:2!important}
+#intro.opening .envelope{overflow:hidden!important;clip-path:inset(0 round 12px)!important}
+#intro.opening .letter{bottom:0!important;transform:translate3d(0,-6px,0) scale(.985)!important;z-index:2!important;transition:transform 1500ms cubic-bezier(.22,.72,.18,1) 900ms!important}
+#intro.opening .env-front{z-index:4!important}
+#intro.opening .env-flap{z-index:5!important}
+@media(max-width:420px){#intro.opening .letter{transform:translate3d(0,-4px,0) scale(.975)!important}}
+</style>
 </body></html>
