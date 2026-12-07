@@ -677,4 +677,16 @@ main{padding:clamp(1rem,4vw,2.4rem) 1rem 4rem!important}
 </style>
 
 
+
+<style id="envelope-corner-and-paper-containment">
+/* Softly rounded stationery corners; conceal the insert while tucked and at the pocket edge */
+#intro .envelope{border-radius:12px!important;overflow:hidden!important;clip-path:inset(0 round 12px)!important}
+#intro .env-back{border-radius:12px!important}
+#intro .env-front{border-radius:0 0 12px 12px!important}
+#intro .letter{bottom:0!important;height:82%!important;left:9%!important;right:9%!important;border-radius:5px 5px 0 0!important;transform:translate3d(0,34px,0) scale(.955)!important;z-index:2!important}
+#intro.opening .envelope{overflow:visible!important;clip-path:none!important}
+#intro.opening .letter{transform:translate3d(0,-132px,0) scale(1.015)!important;z-index:3!important}
+#intro.opening .env-front{border-radius:0 0 12px 12px!important;z-index:4!important}
+@media(max-width:420px){#intro .letter{transform:translate3d(0,30px,0) scale(.95)!important}#intro.opening .letter{transform:translate3d(0,-112px,0) scale(1.01)!important}}
+</style>
 </body></html>
