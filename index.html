@@ -701,4 +701,17 @@ main{padding:clamp(1rem,4vw,2.4rem) 1rem 4rem!important}
 #intro.opening .env-flap{z-index:5!important}
 @media(max-width:420px){#intro.opening .letter{transform:translate3d(0,-4px,0) scale(.975)!important}}
 </style>
+
+<style id="paper-emerges-over-top-edge">
+/* Hold the sheet inside the pocket until flap clears, then slide it upward through the top edge. */
+#intro .envelope{overflow:hidden!important;clip-path:inset(0 round 12px)!important}
+#intro:not(.opening) .letter{bottom:0!important;transform:translate3d(0,0,0) scale(.955)!important;opacity:1!important}
+#intro.opening .envelope{overflow:visible!important;clip-path:none!important}
+#intro.opening .letter{position:absolute!important;bottom:0!important;z-index:3!important;transform:translate3d(0,-164px,0) scale(1.015)!important;transition:transform 1750ms cubic-bezier(.18,.72,.16,1) 760ms!important;opacity:1!important}
+#intro.opening .env-back{z-index:1!important}
+#intro.opening .env-front{z-index:4!important;pointer-events:none!important}
+#intro.opening .env-flap{z-index:5!important}
+@media(max-width:420px){#intro.opening .letter{transform:translate3d(0,-138px,0) scale(1.01)!important}}
+@media(prefers-reduced-motion:reduce){#intro.opening .letter{transition:none!important}}
+</style>
 </body></html>
