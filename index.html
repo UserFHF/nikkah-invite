@@ -579,4 +579,17 @@ main{padding:clamp(1rem,4vw,2.4rem) 1rem 4rem!important}
 @media(max-width:420px){#intro.opening .letter{transform:translateY(-128px) scale(1.025)!important}}
 @media(prefers-reduced-motion:reduce){#intro .letter,#intro .env-flap,#intro .env-front{transition:none!important}}
 </style>
+
+<style id="envelope-silhouette-redesign">
+/* New silhouette: a sculpted six-sided couture envelope, not the former plain rectangle */
+#intro .envelope{width:min(88vw,390px)!important;height:270px!important;filter:drop-shadow(0 24px 24px rgba(77,35,39,.24))!important;clip-path:polygon(0 8%,50% 0,100% 8%,100% 92%,50% 100%,0 92%)!important;overflow:visible!important}
+#intro .env-back{border-radius:0!important;background:linear-gradient(145deg,#f0dfc5 0%,#d2b28a 48%,#b99168 100%)!important;border:0!important;clip-path:polygon(0 8%,50% 0,100% 8%,100% 92%,50% 100%,0 92%)!important;box-shadow:inset 0 0 0 2px rgba(255,248,229,.65),inset 0 0 0 7px rgba(145,102,58,.14)!important}
+#intro .env-front{clip-path:polygon(0 8%,50% 62%,100% 8%,100% 92%,50% 100%,0 92%)!important;background:linear-gradient(145deg,#f7e9d1,#d9bd96 55%,#c6a27a)!important;border:0!important;filter:drop-shadow(0 -1px 0 rgba(255,255,255,.45))!important}
+#intro .env-flap{clip-path:polygon(0 8%,50% 0,100% 8%,50% 66%)!important;background:linear-gradient(160deg,#f8e9ce 0%,#d7b68c 58%,#b99168 100%)!important;border:0!important;filter:drop-shadow(0 3px 2px rgba(93,56,31,.14))!important}
+#intro .letter{left:9%!important;right:9%!important;bottom:10%!important;height:78%!important;background:linear-gradient(145deg,#fffdf7,#f1e1c8)!important;border:1px solid #b99152!important;box-shadow:inset 0 0 0 5px rgba(255,255,255,.55),0 3px 12px rgba(83,49,28,.08)!important}
+#intro .letter:before{inset:10px!important;border:1px solid rgba(173,132,69,.42)!important}
+#intro .env-ornament{top:63%!important;font-size:2.4rem!important;color:rgba(111,35,54,.62)!important;text-shadow:0 1px rgba(255,255,255,.55)}
+#intro.opening .env-front{clip-path:polygon(0 8%,50% 62%,100% 8%,100% 92%,50% 100%,0 92%)!important}
+@media(max-width:420px){#intro .envelope{height:238px!important;width:min(88vw,350px)!important}}
+</style>
 </body></html>
