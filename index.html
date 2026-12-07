@@ -608,4 +608,22 @@ main{padding:clamp(1rem,4vw,2.4rem) 1rem 4rem!important}
 #intro.opening .envelope{transform:translateY(-5px) scale(1.025)!important}
 @media(max-width:420px){#intro .envelope{height:205px!important;width:min(88vw,350px)!important}#intro.opening .letter{transform:translateY(-122px) scale(1.02)!important}}
 </style>
+
+<style id="premium-envelope-refinement">
+/* Elegant stationery detailing: preserve classic envelope geometry, add depth and ornament */
+#intro .envelope{width:min(90vw,410px)!important;height:242px!important;border-radius:5px!important;filter:drop-shadow(0 24px 30px rgba(63,25,34,.22))!important;transform-style:preserve-3d!important}
+#intro .env-back{background:linear-gradient(145deg,#f8edda 0%,#e8d2ae 52%,#d8b98d 100%)!important;border:1px solid rgba(139,94,53,.62)!important;box-shadow:inset 0 0 0 5px rgba(255,250,239,.46),inset 0 0 0 6px rgba(174,132,77,.22)!important}
+#intro .env-front{background:linear-gradient(150deg,#f6e7cf 0%,#e8d0aa 55%,#d7b88c 100%)!important;clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%)!important;filter:drop-shadow(0 -1px 1px rgba(255,255,255,.65))!important}
+#intro .env-flap{background:linear-gradient(180deg,#fff4df 0%,#ead2aa 72%,#d6b486 100%)!important;clip-path:polygon(0 0,100% 0,50% 62%)!important;transform-origin:50% 0!important;backface-visibility:visible!important;filter:drop-shadow(0 5px 5px rgba(94,52,34,.12))!important}
+#intro .letter{border-radius:2px!important;background:linear-gradient(135deg,#fffdf7,#f8eedc)!important;border:1px solid rgba(174,133,78,.8)!important;box-shadow:inset 0 0 0 5px rgba(255,255,255,.68),inset 0 0 0 6px rgba(174,133,78,.19),0 8px 24px rgba(71,35,36,.12)!important}
+#intro .letter:before{content:""!important;position:absolute!important;inset:13px!important;border:1px solid rgba(173,132,77,.38)!important;pointer-events:none!important}
+#intro .env-ornament{top:59%!important;color:#7d3345!important;text-shadow:0 1px 0 #fff7e8,0 3px 8px rgba(80,25,40,.15)!important;font-size:2.35rem!important}
+#intro .seal{top:59%!important;box-shadow:0 4px 12px rgba(62,20,31,.25),inset 0 2px 4px rgba(255,255,255,.28)!important;border:1px solid rgba(218,178,117,.9)!important}
+#intro.opening .env-flap{transition:transform 1.25s cubic-bezier(.2,.75,.2,1),filter .8s ease!important;transform:rotateX(180deg)!important}
+#intro.opening .letter{transition:transform 1.55s cubic-bezier(.16,.82,.18,1),box-shadow 1.2s ease!important;transform:translateY(-158px) scale(1.045)!important;box-shadow:inset 0 0 0 5px rgba(255,255,255,.68),inset 0 0 0 6px rgba(173,132,77,.24),0 22px 45px rgba(71,35,36,.2)!important}
+#intro.opening .env-front{transition:opacity 1s ease!important;opacity:.18!important}
+#intro.opening .envelope{transition:transform 1.4s cubic-bezier(.16,.82,.18,1),filter 1.2s ease!important;transform:translateY(-9px) scale(1.035)!important;filter:drop-shadow(0 30px 36px rgba(63,25,34,.24))!important}
+@media(max-width:420px){#intro .envelope{height:218px!important;width:min(90vw,365px)!important}#intro.opening .letter{transform:translateY(-132px) scale(1.025)!important}}
+@media(prefers-reduced-motion:reduce){#intro.opening .env-flap,#intro.opening .letter,#intro.opening .envelope{transition:none!important}}
+</style>
 </body></html>
