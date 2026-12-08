@@ -867,4 +867,19 @@ body{color:#4a3a2a!important;background-color:#f1e3c4!important;background-image
 .verse-panel .verse-text{color:#4a3a2a!important}
 .share-qr small{color:#8a7355!important}
 </style>
+<style id="scroll-reveal-refinement">
+/* Elegant scroll-triggered reveal for invitation copy and sections. */
+.rv{opacity:0;transform:translate3d(0,24px,0);filter:blur(2px);transition:opacity .85s ease,transform .85s cubic-bezier(.2,.7,.2,1),filter .85s ease;transition-delay:var(--reveal-delay,0ms);will-change:opacity,transform,filter}
+.rv.in{opacity:1;transform:translate3d(0,0,0);filter:blur(0)}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1!important;transform:none!important;filter:none!important;transition:none!important}}
+</style>
+<script id="scroll-reveal-refinement-js">
+(function(){
+ var els=document.querySelectorAll('#main .rv');
+ els.forEach(function(el,i){el.style.setProperty('--reveal-delay',(i%3)*90+'ms');});
+ if(!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('in')});return;}
+ var reveal=new IntersectionObserver(function(entries){entries.forEach(function(entry){if(entry.isIntersecting){entry.target.classList.add('in');reveal.unobserve(entry.target)}})},{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+ els.forEach(function(el){reveal.observe(el)});
+})();
+</script>
 </body></html>
