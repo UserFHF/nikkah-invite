@@ -1527,4 +1527,16 @@ main{padding:clamp(1.3rem,4vw,3.5rem) .85rem 4rem!important}
 #main .event-connector{color:#9a702e!important}
 
 </style>
+
+<style id="restore-visible-falling-sparkles">
+/* Keep the falling champagne sparkles visible over the invitation, without blocking taps. */
+body>span.pt{
+ position:fixed!important;z-index:30!important;display:block!important;
+ pointer-events:none!important;opacity:.88!important;
+ filter:drop-shadow(0 0 5px rgba(255,222,145,.9))!important;
+}
+body>span.pt:before,body>span.pt:after{opacity:.95!important}
+@media(prefers-reduced-motion:reduce){body>span.pt{display:none!important}}
+</style>
+
 </body></html>
