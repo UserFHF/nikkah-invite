@@ -874,4 +874,44 @@ body:after{content:"";position:fixed;inset:17px;z-index:2;pointer-events:none;bo
 #intro{position:relative;z-index:3;background:radial-gradient(ellipse at center,rgba(255,251,237,.97),rgba(242,225,190,.91) 58%,rgba(194,155,83,.55)),linear-gradient(135deg,#f8edd5,#e2c990)!important}
 @media(max-width:520px){body:after{inset:9px}}
 </style>
+
+<style id="main-page-scoped-layout-fix">
+:root{--paper:#f6ecd8;--ruby:#741b38;--copy:#563d34;--gold:#b18a4b;--gold-line:rgba(157,117,55,.58)}
+/* Keep the envelope screen completely independent from the inner invitation redesign. */
+#main{position:relative;z-index:1;min-height:100vh;padding:clamp(24px,5vw,58px) 18px 76px!important;background:transparent!important}
+#main:before{content:"";position:absolute;inset:12px;pointer-events:none;border:1px solid rgba(164,126,65,.22);border-radius:28px}
+#main>.card.combined-invitation{width:min(100%,760px);margin:0 auto;padding:clamp(66px,10vw,94px) clamp(22px,6vw,64px) 48px!important;position:relative;overflow:hidden;border:1.5px solid var(--gold)!important;border-radius:310px 310px 28px 28px!important;background:radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.9),transparent 40%),linear-gradient(150deg,#fff9ec 0%,#f8edda 48%,#efdfc1 100%)!important;box-shadow:0 28px 70px rgba(72,43,34,.16),inset 0 0 0 1px rgba(255,255,255,.85)!important}
+#main>.card.combined-invitation:before{content:"";position:absolute;inset:12px;border:1px solid rgba(160,119,57,.6)!important;border-radius:298px 298px 19px 19px!important;pointer-events:none}
+#main>.card.combined-invitation:after{content:"❦";position:absolute;top:20px;left:50%;transform:translateX(-50%);font:2rem 'Cormorant Garamond',serif;color:#b28a4a;opacity:.8;pointer-events:none}
+#main .card>*{position:relative;z-index:1}
+#main .couple-lockup{margin:1.4rem auto 1.25rem}
+#main .couple-lockup .nm.sc.gold{font:400 clamp(3.8rem,10vw,5.35rem)/1.05 'Great Vibes',cursive!important;letter-spacing:.005em;background:linear-gradient(100deg,#5a1028 0%,#8a2543 48%,#64152f 100%)!important;background-clip:text!important;-webkit-background-clip:text!important;color:transparent!important;-webkit-text-fill-color:transparent!important;filter:drop-shadow(0 1px 0 rgba(255,255,255,.78))}
+#main .couple-lockup .par{color:#6a5045!important;-webkit-text-fill-color:#6a5045!important}
+#main .event-block{position:relative;margin:1.35rem auto;padding:1.7rem clamp(1rem,4vw,2rem) 1.8rem!important;max-width:560px;border:1px solid var(--gold-line)!important;border-radius:24px!important;background:linear-gradient(145deg,#fffaf0 0%,#f6e9d1 100%)!important;box-shadow:0 13px 32px rgba(76,47,34,.09),inset 0 1px 0 #fff!important}
+#main .event-block:before{content:"";position:absolute;inset:7px;border:1px solid rgba(177,138,75,.28);border-radius:17px;pointer-events:none}
+#main .event-kicker{color:#9b7742!important;-webkit-text-fill-color:#9b7742!important}
+#main .event-title{color:var(--ruby)!important;-webkit-text-fill-color:var(--ruby)!important}
+#main .event-date{border-top:1px solid rgba(177,138,75,.55);border-bottom:1px solid rgba(177,138,75,.55)}
+#main .event-date strong{color:var(--ruby)!important;-webkit-text-fill-color:var(--ruby)!important}
+#main .event-date b{color:#7a5233!important;-webkit-text-fill-color:#7a5233!important}
+#main .event-venue,#main .celebration-host{color:var(--copy)!important;-webkit-text-fill-color:var(--copy)!important}
+#main .event-venue strong{color:var(--ruby)!important;-webkit-text-fill-color:var(--ruby)!important}
+#main .count{max-width:490px;margin:2rem auto 1.5rem;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(7px,2vw,13px)}
+#main .count div{padding:1rem .35rem .8rem;border:1px solid rgba(165,124,62,.52);border-radius:17px;background:linear-gradient(145deg,#fffaf0,#f0dfc1)!important;box-shadow:0 7px 17px rgba(76,47,34,.08),inset 0 1px 0 #fff}
+#main .count b{display:block;color:var(--ruby)!important;-webkit-text-fill-color:var(--ruby)!important}
+#main .count i{color:#886a48!important}
+#main .below{max-width:760px;margin:2rem auto 0;padding:0}
+#main .below section{position:relative;margin:1.4rem auto 2rem!important;padding:clamp(1.5rem,4vw,2.5rem)!important;border:1px solid var(--gold-line)!important;border-radius:24px!important;background:linear-gradient(145deg,#fffaf0 0%,#f3e4ca 100%)!important;box-shadow:0 16px 38px rgba(76,47,34,.1),inset 0 1px 0 #fff!important}
+#main .below section:before{content:"";position:absolute;inset:8px;border:1px solid rgba(177,138,75,.27);border-radius:17px;pointer-events:none}
+#main .below section>*{position:relative;z-index:1}
+#main .below h2{color:var(--ruby)!important;-webkit-text-fill-color:var(--ruby)!important}
+#main .below p{color:var(--copy)!important;-webkit-text-fill-color:var(--copy)!important}
+#main .share-qr img{padding:9px;border:1px solid var(--gold)!important;border-radius:15px!important;background:#fff!important;box-shadow:0 9px 24px rgba(76,47,34,.12)!important}
+#main .verse-panel{background:linear-gradient(145deg,#fffaf0,#efe0c5)!important}
+#main .verse-text{color:var(--ruby)!important;-webkit-text-fill-color:var(--ruby)!important}
+#main .gal img,#main .gal video{border:1px solid var(--gold)!important;border-radius:15px!important;box-shadow:0 7px 18px rgba(76,47,34,.1)}
+#main .btn,#main button{border:1px solid #a77e3d!important;border-radius:999px!important;background:linear-gradient(180deg,#dfc58e 0%,#c7a461 100%)!important;color:#542038!important;-webkit-text-fill-color:#542038!important;box-shadow:0 6px 15px rgba(91,62,31,.14),inset 0 1px 0 rgba(255,255,255,.7)!important}
+body>span.pt{position:fixed!important;z-index:7!important;display:block!important;pointer-events:none!important;opacity:.9!important;filter:drop-shadow(0 0 6px rgba(255,218,139,.8))}
+@media(max-width:600px){#main{padding:24px 10px 48px!important}#main:before{inset:5px;border-radius:18px}#main>.card.combined-invitation{padding:70px 15px 34px!important;border-radius:218px 218px 22px 22px!important}#main>.card.combined-invitation:before{inset:7px;border-radius:210px 210px 15px 15px!important}#main>.card.combined-invitation:after{top:14px;font-size:1.65rem}#main .couple-lockup .nm.sc.gold{font-size:clamp(3.35rem,13vw,4.25rem)!important}#main .event-block{padding:1.4rem .9rem 1.5rem!important;border-radius:20px!important}#main .count{gap:6px}#main .count div{padding:.8rem .15rem .65rem;border-radius:13px}#main .below section{padding:1.5rem 1rem!important;border-radius:20px!important}#main .below section:before{inset:6px;border-radius:14px}}
+</style>
 </body></html>
