@@ -914,4 +914,11 @@ body:after{content:"";position:fixed;inset:17px;z-index:2;pointer-events:none;bo
 body>span.pt{position:fixed!important;z-index:7!important;display:block!important;pointer-events:none!important;opacity:.9!important;filter:drop-shadow(0 0 6px rgba(255,218,139,.8))}
 @media(max-width:600px){#main{padding:24px 10px 48px!important}#main:before{inset:5px;border-radius:18px}#main>.card.combined-invitation{padding:70px 15px 34px!important;border-radius:218px 218px 22px 22px!important}#main>.card.combined-invitation:before{inset:7px;border-radius:210px 210px 15px 15px!important}#main>.card.combined-invitation:after{top:14px;font-size:1.65rem}#main .couple-lockup .nm.sc.gold{font-size:clamp(3.35rem,13vw,4.25rem)!important}#main .event-block{padding:1.4rem .9rem 1.5rem!important;border-radius:20px!important}#main .count{gap:6px}#main .count div{padding:.8rem .15rem .65rem;border-radius:13px}#main .below section{padding:1.5rem 1rem!important;border-radius:20px!important}#main .below section:before{inset:6px;border-radius:14px}}
 </style>
+
+<style id="final-entry-visibility-fix">
+/* Keep the envelope as a true full-screen entry layer on desktop and mobile. */
+#intro{position:fixed!important;inset:0!important;width:100%;height:100vh;height:100dvh;min-height:100svh;z-index:20!important;}
+#intro.gone{pointer-events:none;}
+#intro .seal{cursor:pointer;touch-action:manipulation;}
+</style>
 </body></html>
