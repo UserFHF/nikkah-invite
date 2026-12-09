@@ -407,7 +407,7 @@ main{max-width:100%;background:radial-gradient(ellipse at 50% 24%,rgba(255,255,2
   <section class="event-block rv">
     <p class="event-kicker">THE SECOND CELEBRATION</p>
     <h2 class="event-title cz">NIKKAH CELEBRATION</h2>
-    <p class="celebration-host">NIZAM UDDIN &amp; FAHMIDA AFROZ<br>CORDIALLY INVITE YOU TO THE NIKKAH CELEBRATION OF THEIR DAUGHTER</p>
+    <p class="celebration-host"><span class="host-names">NIZAM UDDIN &amp; FAHMIDA AFROZ</span><span class="host-invitation">CORDIALLY INVITE YOU TO THE NIKKAH CELEBRATION OF THEIR DAUGHTER</span></p>
     <div class="event-date"><span>MONDAY</span><strong>11</strong><span>JANUARY 2027</span><b>07:00 PM</b></div>
     <p class="event-venue"><strong>Gulshan Shooting Club</strong><br>Dhaka</p>
     <a class="btn celebration-map" href="https://www.google.com/maps/search/?api=1&amp;query=Gulshan+Shooting+Club+Dhaka+Bangladesh" target="_blank" rel="noopener noreferrer">View Venue Location</a>
@@ -954,6 +954,48 @@ body>span.pt{position:fixed!important;z-index:7!important;display:block!importan
 @media(max-width:600px){
   #main .celebration-host{font-size:1rem!important;letter-spacing:.045em!important}
   #main .count b{font-size:clamp(1.8rem,8vw,2.3rem)!important}
+}
+</style>
+
+
+<style id="final-host-and-countdown-font-sizing">
+#main .celebration-host{
+  max-width:470px!important;
+  margin:1rem auto!important;
+  font-family:'Cormorant Garamond',Georgia,serif!important;
+  font-weight:600!important;
+  line-height:1.55!important;
+  letter-spacing:.055em!important;
+  text-wrap:balance;
+}
+#main .celebration-host .host-names{
+  display:block;
+  margin-bottom:.28rem;
+  font-size:1rem;
+  letter-spacing:.09em;
+  font-weight:600;
+}
+#main .celebration-host .host-invitation{
+  display:block;
+  font-size:.84rem;
+  line-height:1.65;
+  letter-spacing:.065em;
+  font-weight:500;
+}
+#main .count b{
+  font-family:Georgia,'Times New Roman',serif!important;
+  font-style:normal!important;
+  font-weight:600!important;
+  font-size:clamp(2rem,6vw,2.55rem)!important;
+  line-height:1!important;
+  font-variant-numeric:lining-nums!important;
+  font-feature-settings:"lnum" 1!important;
+  letter-spacing:0!important;
+}
+@media(max-width:600px){
+  #main .celebration-host .host-names{font-size:.9rem;letter-spacing:.065em}
+  #main .celebration-host .host-invitation{font-size:.76rem;letter-spacing:.045em;line-height:1.6}
+  #main .count b{font-size:clamp(1.8rem,8vw,2.25rem)!important}
 }
 </style>
 
