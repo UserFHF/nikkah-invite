@@ -866,4 +866,12 @@ body>span.pt:before,body>span.pt:after{opacity:.9!important}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#main .rv{opacity:1;transform:none;transition:none}#main .btn,#main .event-block,#main .count div{transition:none}body>span.pt{display:none!important}}
 </style>
+<style id="restore-entry-envelope-original-colors">
+/* Restore the original entrance-screen palette only. The envelope artwork and motion remain untouched. */
+html,body{background-color:#efe2c1!important}
+body:before{content:"";position:fixed;inset:0;z-index:0;pointer-events:none;background-image:url("/background.webp");background-position:center;background-size:100% 100%;background-repeat:no-repeat;opacity:.9}
+body:after{content:"";position:fixed;inset:17px;z-index:2;pointer-events:none;border:1px solid rgba(137,96,32,.48);outline:1px solid rgba(255,251,235,.78);outline-offset:5px;box-shadow:inset 0 0 0 6px rgba(255,250,232,.25),inset 0 0 80px rgba(145,103,36,.1)}
+#intro{position:relative;z-index:3;background:radial-gradient(ellipse at center,rgba(255,251,237,.97),rgba(242,225,190,.91) 58%,rgba(194,155,83,.55)),linear-gradient(135deg,#f8edd5,#e2c990)!important}
+@media(max-width:520px){body:after{inset:9px}}
+</style>
 </body></html>
