@@ -468,7 +468,7 @@ var uploadFormUrl="https://forms.gle/Dt6zEFY9jRS9MUAd8";$("uploadQr").src="https
 
 $("initials").innerHTML=C.bride.charAt(0)+" &amp; "+C.groom.charAt(0);$("letterNames").innerHTML=C.bride+" <i>&amp;</i> "+C.groom;
 $("coupleFoot").innerHTML=C.bride+" &amp; "+C.groom;
-$("brideName").innerHTML=C.brideFull;$("groomName").innerHTML='<span class="groom-initial">N</span>'+C.groomFull.slice(1);
+$("brideName").innerHTML=C.brideFull;$("groomName").innerHTML='<span class="groom-initial">N</span>abil <span class="groom-initial">M</span>ohammed Taslim';
 $("brideParents").innerHTML=C.brideParents;$("groomParents").innerHTML=C.groomParents;
 $("venue").innerHTML=C.venue;$("addr").innerHTML=C.address;$("mapLink").href=C.mapUrl;
 var z={timeZone:"Asia/Dhaka"},f=function(o){return d.toLocaleDateString("en-GB",Object.assign({},z,o))};
@@ -1030,6 +1030,27 @@ body>span.pt{position:fixed!important;z-index:7!important;display:block!importan
   -webkit-background-clip:text;
   background-clip:text;
   -webkit-text-fill-color:transparent;
+}
+</style>
+
+
+<style id="same-script-capital-initials">
+/* Keep N and M in the same Great Vibes lettering as the full groom name. */
+#main .couple-lockup #groomName .groom-initial{
+  display:inline;
+  font-family:'Great Vibes',cursive!important;
+  font-size:1em!important;
+  font-weight:400!important;
+  font-style:normal!important;
+  line-height:inherit!important;
+  vertical-align:baseline!important;
+  margin:0!important;
+  background:none!important;
+  -webkit-background-clip:initial!important;
+  background-clip:initial!important;
+  color:inherit!important;
+  -webkit-text-fill-color:inherit!important;
+  filter:none!important;
 }
 </style>
 
