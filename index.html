@@ -468,7 +468,7 @@ var uploadFormUrl="https://forms.gle/Dt6zEFY9jRS9MUAd8";$("uploadQr").src="https
 
 $("initials").innerHTML=C.bride.charAt(0)+" &amp; "+C.groom.charAt(0);$("letterNames").innerHTML=C.bride+" <i>&amp;</i> "+C.groom;
 $("coupleFoot").innerHTML=C.bride+" &amp; "+C.groom;
-$("brideName").innerHTML=C.brideFull;$("groomName").innerHTML=C.groomFull;
+$("brideName").innerHTML=C.brideFull;$("groomName").innerHTML='<span class="groom-initial">N</span>'+C.groomFull.slice(1);
 $("brideParents").innerHTML=C.brideParents;$("groomParents").innerHTML=C.groomParents;
 $("venue").innerHTML=C.venue;$("addr").innerHTML=C.address;$("mapLink").href=C.mapUrl;
 var z={timeZone:"Asia/Dhaka"},f=function(o){return d.toLocaleDateString("en-GB",Object.assign({},z,o))};
@@ -1011,6 +1011,25 @@ body>span.pt{position:fixed!important;z-index:7!important;display:block!importan
   line-height:1!important;
   font-variant-numeric:lining-nums!important;
   font-feature-settings:"lnum" 1!important;
+}
+</style>
+
+
+<style id="groom-capital-initial">
+/* Give the capital N a distinct, unmistakably uppercase calligraphic initial. */
+#main .couple-lockup #groomName .groom-initial{
+  display:inline-block;
+  font-family:'Cinzel',Georgia,serif!important;
+  font-size:.82em!important;
+  font-weight:600!important;
+  font-style:normal!important;
+  line-height:1!important;
+  vertical-align:.025em;
+  margin-right:-.015em;
+  background:linear-gradient(100deg,#5a1028 0%,#8a2543 48%,#64152f 100%);
+  -webkit-background-clip:text;
+  background-clip:text;
+  -webkit-text-fill-color:transparent;
 }
 </style>
 
