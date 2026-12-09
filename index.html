@@ -1318,4 +1318,69 @@ main{padding:clamp(1.3rem,4vw,3.5rem) .85rem 4rem!important}
   #main .event-block,#main .count div,#main .btn,#main button,#main .rv{transition:none!important}
 }
 </style>
+
+<style id="color-grading-refinement">
+/* Richer wedding-stationery grading. Main invitation only; envelope intro is untouched. */
+#main{
+  --ui-ink:#741d3b!important;--ui-copy:#604438!important;--ui-gold:#b58a45!important;
+  background:
+    radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.88),transparent 56%),
+    linear-gradient(180deg,#fff8e9 0%,#f2e3c4 52%,#fff7e8 100%)!important;
+  color:#741d3b!important;
+}
+#main>.card.combined-invitation{
+  background:linear-gradient(145deg,#fffdf6 0%,#fff5df 56%,#f8e9c9 100%)!important;
+  border-color:rgba(166,119,49,.66)!important;
+  box-shadow:0 24px 62px rgba(83,42,35,.13),inset 0 0 0 1px rgba(255,255,255,.9)!important;
+}
+#main>.card.combined-invitation:before{border-color:rgba(166,119,49,.42)!important}
+#main .ar,#main .event-title,#main .below h2,#main .verse-text{
+  color:#781d3c!important;-webkit-text-fill-color:#781d3c!important;
+}
+#main .couple-lockup .nm.sc.gold{
+  background:linear-gradient(100deg,#67152f 0%,#9d304d 48%,#70172f 100%)!important;
+  background-clip:text!important;-webkit-background-clip:text!important;
+  color:transparent!important;-webkit-text-fill-color:transparent!important;
+  filter:drop-shadow(0 1px 0 rgba(255,255,255,.95))!important;
+}
+#main .couple-lockup .par,#main .event-venue,#main .below p,#main .below small,
+#main .card>p[style*="margin:1.1rem"],#main .verse-text{
+  color:#604438!important;-webkit-text-fill-color:#604438!important;
+}
+#main .event-block{
+  background:linear-gradient(145deg,#fffdf7 0%,#fff5e2 100%)!important;
+  border-color:rgba(174,130,61,.52)!important;
+  box-shadow:0 12px 28px rgba(91,57,34,.075),inset 0 1px 0 #fff!important;
+}
+#main .event-block:before{border-color:rgba(174,130,61,.28)!important}
+#main .event-kicker,#main .verse-reference{color:#987039!important;-webkit-text-fill-color:#987039!important}
+#main .event-date strong,#main .event-date b,#main .count b{
+  color:#7b1d3c!important;-webkit-text-fill-color:#7b1d3c!important;
+}
+#main .event-date,#main .count div{border-color:rgba(174,130,61,.42)!important}
+#main .count div{
+  background:linear-gradient(145deg,#fffdf8,#f9edda)!important;
+  box-shadow:0 7px 18px rgba(91,57,34,.065),inset 0 1px 0 #fff!important;
+}
+#main .below section{
+  background:linear-gradient(145deg,#fffdf7 0%,#fbf0dc 100%)!important;
+  border-color:rgba(174,130,61,.42)!important;
+  box-shadow:0 12px 30px rgba(91,57,34,.07),inset 0 1px 0 #fff!important;
+}
+#main .below section:before{border-color:rgba(174,130,61,.24)!important}
+#main .btn,#main button{
+  background:linear-gradient(180deg,#e9d29a 0%,#d5b36c 100%)!important;
+  color:#641b36!important;-webkit-text-fill-color:#641b36!important;
+  border-color:#ad8240!important;
+  box-shadow:0 6px 16px rgba(100,69,33,.14),inset 0 1px 0 rgba(255,255,255,.8)!important;
+}
+#main .share-actions a.btn:nth-child(2){
+  background:#fffaf0!important;color:#781f3e!important;-webkit-text-fill-color:#781f3e!important;
+  border-color:rgba(174,130,61,.65)!important;
+}
+#main .verse-panel{background:linear-gradient(145deg,#fffdf7,#f8ebd3)!important}
+#main .share-qr img{background:#fffdf7!important;border-color:#b58a45!important}
+#main .gal img,#main .gal video{border-color:rgba(174,130,61,.62)!important}
+</style>
+
 </body></html>
